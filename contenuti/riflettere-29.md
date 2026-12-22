@@ -10,66 +10,51 @@
 
 <div class="nota piccola">
 
-Le letture sono quelle del rito ambrosiano, in una traduzione di servizio dai testi originali preparata per questo libretto. Nella celebrazione si usano i testi del Lezionario: [li trovi su chiesadimilano.it](https://www.chiesadimilano.it/?p=2886302).
+Le letture sono quelle del Lezionario ambrosiano. Le trovi anche su [chiesadimilano.it](https://www.chiesadimilano.it/?p=2886302).
 
 </div>
 
-### Lettura – Michea 4,1-4
+### Lettura
 
-Negli ultimi tempi
-il monte della casa del Signore
-sarà piantato più in alto di tutti i monti
-e svetterà sopra le colline:
-là accorreranno i popoli.
-Verranno nazioni numerose e diranno:
-«Su, saliamo al monte del Signore,
-alla casa del Dio di Giacobbe:
-ci mostrerà le sue strade
-e noi cammineremo sui suoi sentieri».
-Perché da Sion verrà l'insegnamento
-e da Gerusalemme la parola del Signore.
+*Mi 4, 1-4*
 
-Egli farà da giudice tra molti popoli
-e da arbitro tra nazioni potenti, anche lontane.
-Con le loro spade costruiranno aratri,
-con le loro lance falci da potatura;
-un popolo non alzerà più la spada contro un altro
-e non si eserciteranno più nell'arte della guerra.
-Ciascuno siederà in pace sotto la sua vite e sotto il suo fico,
-e nessuno gli farà paura,
-perché lo ha detto la bocca del Signore degli eserciti.
+**Lettura del profeta Michea**
 
-### Salmo 95 (96)
+In quei giorni. Il Signore parlò a Michea dicendo: «Alla fine dei giorni il monte del tempio del Signore sarà saldo sulla cima dei monti e si innalzerà sopra i colli, e ad esso affluiranno i popoli. Verranno molte genti e diranno: “Venite, saliamo sul monte del Signore e al tempio del Dio di Giacobbe, perché ci insegni le sue vie e possiamo camminare per i suoi sentieri”. Poiché da Sion uscirà la legge e da Gerusalemme la parola del Signore. Egli sarà giudice fra molti popoli e arbitro fra genti potenti, fino alle più lontane. Spezzeranno le loro spade e ne faranno aratri, delle loro lance faranno falci; una nazione non alzerà più la spada contro un’altra nazione, non impareranno più l’arte della guerra. Sederanno ognuno tranquillo sotto la vite e sotto il fico e più nessuno li spaventerà, perché la bocca del Signore degli eserciti ha parlato!».
 
-**R.** Raccontate a tutti i popoli le meraviglie del Signore.
+### Salmo
 
-Cantate al Signore un canto nuovo,
-canti al Signore la terra intera.
-Cantate al Signore, benedite il suo nome,
-ogni giorno raccontate che lui salva. **R.**
+*Sal 95 (96)*
 
-Fate conoscere ai popoli la sua gloria,
-a tutte le nazioni i suoi prodigi.
-Date al Signore, famiglie dei popoli,
-date al Signore gloria e forza. **R.**
+> **Gloria nei cieli e gioia sulla terra.**
 
-Dite tra le genti: «Il Signore è re!».
-Ha reso stabile il mondo, non vacillerà;
-giudica i popoli con rettitudine. **R.**
+Cantate al Signore un canto nuovo,  
+cantate al Signore, uomini di tutta la terra.  
+Cantate al Signore, benedite il suo nome. **R**
 
-### Epistola – Prima lettera ai Corinzi 1,1-10
+Annunciate di giorno in giorno la sua salvezza.  
+In mezzo alle genti narrate la sua gloria,  
+a tutti i popoli dite le sue meraviglie. **R**
 
-Paolo, chiamato a essere apostolo di Cristo Gesù per volontà di Dio, e il fratello Sòstene, alla Chiesa di Dio che è a Corinto: a voi, che in Cristo Gesù siete stati resi santi e siete chiamati a essere santi, insieme a tutti quelli che, in qualsiasi luogo, invocano il nome del Signore nostro Gesù Cristo, che è Signore loro e nostro. Grazia a voi e pace da Dio nostro Padre e dal Signore Gesù Cristo.
+Il Signore ha fatto i cieli.  
+Maestà e onore sono davanti a lui,  
+forza e splendore nel suo santuario. **R**
 
-Ringrazio sempre il mio Dio per voi, per la grazia di Dio che vi è stata donata in Cristo Gesù: in lui siete diventati ricchi di tutto, di ogni parola e di ogni conoscenza. La testimonianza su Cristo ha messo radici salde in mezzo a voi, tanto che non vi manca nessun dono, mentre aspettate che il Signore nostro Gesù Cristo si manifesti. Sarà lui a tenervi saldi fino alla fine, senza colpa nel giorno del Signore nostro Gesù Cristo. Dio è fedele: è lui che vi ha chiamati alla comunione con il suo Figlio, Gesù Cristo nostro Signore.
+### Epistola
 
-Fratelli, nel nome del Signore nostro Gesù Cristo vi prego: andate d'accordo in ciò che dite, non ci siano divisioni tra voi, ma siate uniti nello stesso modo di pensare e di giudicare.
+*1Cor 1, 1-10*
 
-### Vangelo – Matteo 2,19-23
+**Prima lettera di san Paolo apostolo ai Corinzi**
 
-In quel tempo. Morto Erode, un angelo del Signore apparve in sogno a Giuseppe in Egitto e gli disse: «Àlzati, prendi con te il bambino e sua madre e torna nella terra d'Israele: sono morti quelli che volevano la vita del bambino».
+Paolo, chiamato a essere apostolo di Cristo Gesù per volontà di Dio, e il fratello Sòstene, alla Chiesa di Dio che è a Corinto, a coloro che sono stati santificati in Cristo Gesù, santi per chiamata, insieme a tutti quelli che in ogni luogo invocano il nome del Signore nostro Gesù Cristo, Signore nostro e loro: grazia a voi e pace da Dio Padre nostro e dal Signore Gesù Cristo! Rendo grazie continuamente al mio Dio per voi, a motivo della grazia di Dio che vi è stata data in Cristo Gesù, perché in lui siete stati arricchiti di tutti i doni, quelli della parola e quelli della conoscenza. La testimonianza di Cristo si è stabilita tra voi così saldamente che non manca più alcun carisma a voi, che aspettate la manifestazione del Signore nostro Gesù Cristo. Egli vi renderà saldi sino alla fine, irreprensibili nel giorno del Signore nostro Gesù Cristo. Degno di fede è Dio, dal quale siete stati chiamati alla comunione con il Figlio suo Gesù Cristo, Signore nostro! Vi esorto pertanto, fratelli, per il nome del Signore nostro Gesù Cristo, a essere tutti unanimi nel parlare, perché non vi siano divisioni tra voi, ma siate in perfetta unione di pensiero e di sentire.
 
-Giuseppe si alzò, prese con sé il bambino e sua madre e rientrò nella terra d'Israele. Ma quando venne a sapere che in Giudea regnava Archelao al posto di suo padre Erode, ebbe paura di andarci. Avvertito in sogno, si ritirò nella regione della Galilea e andò ad abitare in una città chiamata Nazaret, perché si realizzasse quanto era stato detto per bocca dei profeti: «Sarà chiamato Nazareno».
+### Vangelo
+
+*Mt 2, 19-23*
+
+**Lettura del Vangelo secondo Matteo**
+
+In quel tempo. Morto Erode, ecco, un angelo del Signore apparve in sogno a Giuseppe in Egitto e gli disse: «Àlzati, prendi con te il bambino e sua madre e va’ nella terra d’Israele; sono morti infatti quelli che cercavano di uccidere il bambino». Egli si alzò, prese il bambino e sua madre ed entrò nella terra d’Israele. Ma, quando venne a sapere che nella Giudea regnava Archelao al posto di suo padre Erode, ebbe paura di andarvi. Avvertito poi in sogno, si ritirò nella regione della Galilea e andò ad abitare in una città chiamata Nàzaret, perché si compisse ciò che era stato detto per mezzo dei profeti: «Sarà chiamato Nazareno».
 
 ### Per collegare la Messa alla giornata
 

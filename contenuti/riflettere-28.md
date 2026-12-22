@@ -10,84 +10,55 @@
 
 <div class="nota piccola">
 
-Le letture sono quelle del rito ambrosiano, in una traduzione di servizio dai testi originali preparata per questo libretto. Nella celebrazione si usano i testi del Lezionario: [li trovi su chiesadimilano.it](https://www.chiesadimilano.it/?p=2886301).
+Le letture sono quelle del Lezionario ambrosiano. Le trovi anche su [chiesadimilano.it](https://www.chiesadimilano.it/?p=2886301).
 
 </div>
 
-### Lettura – Geremia 31,15-18.20
+### Lettura
 
-Così dice il Signore:
-«A Rama si sente una voce,
-un lamento, un pianto amaro:
-è Rachele che piange i suoi figli;
-non vuole essere consolata,
-perché i suoi figli non ci sono più».
+*Ger 31, 15-18. 20*
 
-Così dice il Signore:
-«Trattieni la voce dal pianto
-e gli occhi dalle lacrime,
-perché la tua fatica avrà la sua ricompensa
-– oracolo del Signore –:
-torneranno dalla terra del nemico.
-C'è una speranza per il tuo domani
-– oracolo del Signore –:
-i tuoi figli torneranno a casa.
+**Lettura del profeta Geremia**
 
-Ho sentito bene Èfraim che si lamentava:
-"Mi hai corretto e io ho accettato la correzione,
-come un giovane toro che non conosceva il giogo.
-Fammi tornare, e io tornerò,
-perché tu sei il Signore, mio Dio". […]
+Così dice il Signore: «Una voce si ode a Rama, un lamento e un pianto amaro: Rachele piange i suoi figli, e non vuole essere consolata per i suoi figli, perché non sono più». Dice il Signore: «Trattieni il tuo pianto, i tuoi occhi dalle lacrime, perché c’è un compenso alle tue fatiche – oracolo del Signore –: essi torneranno dal paese nemico. C’è una speranza per la tua discendenza – oracolo del Signore –: i tuoi figli ritorneranno nella loro terra. Ho udito Èfraim che si lamentava: “Mi hai castigato e io ho subito il castigo come un torello non domato. Fammi ritornare e io ritornerò, perché tu sei il Signore, mio Dio”. Non è un figlio carissimo per me Èfraim, il mio bambino prediletto? Ogni volta che lo minaccio, me ne ricordo sempre con affetto. Per questo il mio cuore si commuove per lui e sento per lui profonda tenerezza». Oracolo del Signore.
 
-Èfraim non è forse per me un figlio carissimo,
-il bambino che fa la mia gioia?
-Ogni volta che parlo di lui
-me ne ricordo con tenerezza.
-Per questo il mio cuore si commuove per lui
-e io avrò di lui una grande compassione»
-– oracolo del Signore.
+### Salmo
 
-### Salmo 123 (124)
+*Sal 123 (124)*
 
-**R.** Il nostro aiuto è nel nome del Signore.
+> **A te grida, Signore, il dolore innocente.**
 
-Se il Signore non fosse stato dalla nostra parte
-– lo dica Israele –,
-se il Signore non fosse stato dalla nostra parte
-quando la gente si alzò contro di noi,
-ci avrebbero divorati vivi
-nel fuoco della loro rabbia. **R.**
+Se il Signore non fosse stato per noi,  
+quando eravamo assaliti,  
+allora ci avrebbero inghiottiti vivi,  
+quando divampò contro di noi la loro collera. **R**
 
-L'acqua ci avrebbe trascinati via,
-la corrente ci sarebbe passata sopra,
-ci avrebbero sommersi acque in piena.
-Benedetto il Signore:
-non ci ha lasciati in pasto ai loro denti. **R.**
+Allora le acque ci avrebbero travolti,  
+un torrente ci avrebbe sommersi;  
+allora ci avrebbero sommersi  
+acque impetuose. **R**
 
-Come un passero ci siamo liberati
-dalla trappola dei cacciatori:
-la trappola si è rotta e noi siamo volati via.
-Il nostro aiuto è nel nome del Signore,
-che ha fatto il cielo e la terra. **R.**
+Siamo stati liberati come un passero  
+dal laccio dei cacciatori:  
+il laccio si è spezzato e noi siamo scampati.  
+Il nostro aiuto è nel nome del Signore:  
+egli ha fatto cielo e terra. **R**
 
-### Epistola – Romani 8,14-21
+### Epistola
 
-Fratelli, tutti quelli che si lasciano guidare dallo Spirito di Dio sono figli di Dio. Non avete ricevuto uno spirito di schiavitù che vi faccia ricadere nella paura, ma lo Spirito che fa di voi dei figli, e in lui gridiamo: «Abbà, Padre!». Lo Spirito stesso, insieme al nostro spirito, ci assicura che siamo figli di Dio. E se siamo figli, siamo anche eredi: eredi di Dio e coeredi di Cristo, se davvero condividiamo le sue sofferenze per condividere anche la sua gloria.
+*Rm 8, 14-21*
 
-Sono convinto che le sofferenze di adesso non reggano il confronto con la gloria che un giorno si manifesterà in noi. Tutto il creato infatti aspetta con ansia che si manifestino i figli di Dio. Il creato è stato sottomesso alla fragilità, non perché lo volesse, ma per volontà di colui che ve lo ha sottomesso; e conserva la speranza di essere anch'esso liberato dalla schiavitù della corruzione, per entrare nella libertà e nella gloria dei figli di Dio.
+**Lettera di san Paolo apostolo ai Romani**
 
-### Vangelo – Matteo 2,13b-18
+Fratelli, tutti quelli che sono guidati dallo Spirito di Dio, questi sono figli di Dio. E voi non avete ricevuto uno spirito da schiavi per ricadere nella paura, ma avete ricevuto lo Spirito che rende figli adottivi, per mezzo del quale gridiamo: «Abbà! Padre!». Lo Spirito stesso, insieme al nostro spirito, attesta che siamo figli di Dio. E se siamo figli, siamo anche eredi: eredi di Dio, coeredi di Cristo, se davvero prendiamo parte alle sue sofferenze per partecipare anche alla sua gloria. Ritengo infatti che le sofferenze del tempo presente non siano paragonabili alla gloria futura che sarà rivelata in noi. L’ardente aspettativa della creazione, infatti, è protesa verso la rivelazione dei figli di Dio. La creazione infatti è stata sottoposta alla caducità – non per sua volontà, ma per volontà di colui che l’ha sottoposta – nella speranza che anche la stessa creazione sarà liberata dalla schiavitù della corruzione per entrare nella libertà della gloria dei figli di Dio.
 
-In quel tempo. Un angelo del Signore apparve in sogno a Giuseppe e gli disse: «Àlzati, prendi con te il bambino e sua madre e fuggi in Egitto. Resta là finché non ti avviserò, perché Erode cerca il bambino per farlo morire».
+### Vangelo
 
-Giuseppe si alzò, di notte prese con sé il bambino e sua madre e si rifugiò in Egitto. Vi rimase fino alla morte di Erode, perché si realizzasse quanto il Signore aveva detto per bocca del profeta: «Dall'Egitto ho chiamato mio figlio».
+*Mt 2, 13b-18*
 
-Erode, quando si rese conto che i Magi lo avevano ingannato, andò su tutte le furie e mandò a uccidere a Betlemme e in tutti i dintorni i bambini dai due anni in giù, secondo il tempo che aveva saputo con precisione dai Magi. Si realizzò allora quanto era stato detto per bocca del profeta Geremia:
-«A Rama si è udita una voce,
-pianto e lamento grande:
-Rachele piange i suoi figli
-e non vuole essere consolata,
-perché non ci sono più».
+**Lettura del Vangelo secondo Matteo**
+
+In quel tempo. Un angelo del Signore apparve in sogno a Giuseppe e gli disse: «Àlzati, prendi con te il bambino e sua madre, fuggi in Egitto e resta là finché non ti avvertirò: Erode infatti vuole cercare il bambino per ucciderlo». Egli si alzò, nella notte, prese il bambino e sua madre e si rifugiò in Egitto, dove rimase fino alla morte di Erode, perché si compisse ciò che era stato detto dal Signore per mezzo del profeta: «Dall’Egitto ho chiamato mio figlio». Quando Erode si accorse che i Magi si erano presi gioco di lui, si infuriò e mandò a uccidere tutti i bambini che stavano a Betlemme e in tutto il suo territorio e che avevano da due anni in giù, secondo il tempo che aveva appreso con esattezza dai Magi. Allora si compì ciò che era stato detto per mezzo del profeta Geremia: «Un grido è stato udito in Rama, un pianto e un lamento grande: Rachele piange i suoi figli e non vuole essere consolata, perché non sono più».
 
 ### Per collegare la Messa alla giornata
 

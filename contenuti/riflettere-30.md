@@ -10,65 +10,57 @@
 
 <div class="nota piccola">
 
-Le letture sono quelle del rito ambrosiano, in una traduzione di servizio dai testi originali preparata per questo libretto. Nella celebrazione si usano i testi del Lezionario: [li trovi su chiesadimilano.it](https://www.chiesadimilano.it/?p=2886313).
+Le letture sono quelle del Lezionario ambrosiano. Le trovi anche su [chiesadimilano.it](https://www.chiesadimilano.it/?p=2886313).
 
 </div>
 
-### Lettura – Michea 4,6-8
+### Lettura
 
-«In quel giorno – oracolo del Signore –
-radunerò chi zoppica,
-raccoglierò chi era stato disperso
-e chi avevo colpito con la sventura.
-Di chi zoppica farò un resto,
-di chi era stato allontanato una nazione forte».
-E il Signore regnerà su di loro sul monte Sion,
-da adesso e per sempre.
-E tu, Torre del gregge,
-collina della figlia di Sion,
-tornerà a te la sovranità di un tempo,
-il regno che spetta alla figlia di Gerusalemme.
+*Mi 4, 6-8*
 
-### Salmo 95 (96)
+**Lettura del profeta Michea**
 
-**R.** Gioisca il cielo, faccia festa la terra: il Signore viene.
+«In quel giorno – oracolo del Signore – radunerò gli zoppi, raccoglierò i dispersi e coloro che ho trattato duramente. Degli zoppi io farò un resto, dei lontani una nazione forte». E il Signore regnerà su di loro sul monte Sion, da allora e per sempre. E a te, torre del gregge, colle della figlia di Sion, a te verrà, ritornerà a te la sovranità di prima, il regno della figlia di Gerusalemme.
 
-Cantate al Signore un canto nuovo,
-canti al Signore la terra intera.
-Cantate al Signore, benedite il suo nome,
-ogni giorno raccontate che lui salva. **R.**
+### Salmo
 
-Dite tra le genti: «Il Signore è re!».
-Ha reso stabile il mondo, non vacillerà;
-giudica i popoli con rettitudine. **R.**
+*Sal 95 (96)*
 
-Gioisca il cielo, faccia festa la terra,
-risuoni il mare e ciò che contiene;
-esultino i campi e quanto vi cresce,
-gridino di gioia gli alberi del bosco. **R.**
+> **Lode a te, Signore, re di eterna gloria.**
 
-Davanti al Signore che viene:
-viene a governare la terra.
-Governerà il mondo con giustizia
-e i popoli con la sua fedeltà. **R.**
+Date al Signore, o famiglie dei popoli,  
+date al Signore gloria e potenza,  
+date al Signore la gloria del suo nome. **R**
 
-### Epistola – Seconda lettera ai Corinzi 1,1-7
+Portate offerte ed entrate nei suoi atri,  
+maestà e onore sono davanti a lui,  
+forza e splendore nel suo santuario. **R**
 
-Paolo, apostolo di Cristo Gesù per volontà di Dio, e il fratello Timòteo, alla Chiesa di Dio che è a Corinto e a tutti i santi dell'intera Acaia: grazia a voi e pace da Dio nostro Padre e dal Signore Gesù Cristo.
+Dite tra le genti: «Il Signore regna!».  
+È stabile il mondo, non potrà vacillare!  
+Egli giudica i popoli con rettitudine. **R**
 
-Sia benedetto Dio, Padre del Signore nostro Gesù Cristo, Padre delle misericordie e Dio di ogni consolazione. Lui ci consola in ogni nostra sofferenza, perché anche noi possiamo consolare chi si trova in qualsiasi sofferenza, con la stessa consolazione che riceviamo da Dio. Come in noi abbondano le sofferenze di Cristo, così per mezzo di Cristo abbonda anche la nostra consolazione.
+### Epistola
 
-Se siamo provati, è perché voi siate consolati e salvati; se siamo consolati, è perché voi riceviate una consolazione che vi dà la forza di sopportare le stesse sofferenze che sopportiamo anche noi. La nostra speranza per voi è salda: sappiamo che, come prendete parte alle sofferenze, così prendete parte anche alla consolazione.
+*2Cor 1, 1-7*
 
-### Vangelo – Luca 11,27b-28
+**Seconda lettera di san Paolo apostolo ai Corinzi**
 
-In quel tempo. Mentre il Signore Gesù parlava, una donna in mezzo alla folla alzò la voce e gli disse: «Beato il grembo che ti ha portato e il seno da cui hai preso il latte!». Ma lui rispose: «Beati piuttosto quelli che ascoltano la parola di Dio e la custodiscono».
+Paolo, apostolo di Gesù Cristo per volontà di Dio, e il fratello Timòteo, alla Chiesa di Dio che è a Corinto e a tutti i santi dell’intera Acaia: grazia a voi e pace da Dio Padre nostro e dal Signore Gesù Cristo. Sia benedetto Dio, Padre del Signore nostro Gesù Cristo, Padre misericordioso e Dio di ogni consolazione! Egli ci consola in ogni nostra tribolazione, perché possiamo anche noi consolare quelli che si trovano in ogni genere di afflizione con la consolazione con cui noi stessi siamo consolati da Dio. Poiché, come abbondano le sofferenze di Cristo in noi, così, per mezzo di Cristo, abbonda anche la nostra consolazione. Quando siamo tribolati, è per la vostra consolazione e salvezza; quando siamo confortati, è per la vostra consolazione, la quale vi dà forza nel sopportare le medesime sofferenze che anche noi sopportiamo. La nostra speranza nei vostri riguardi è salda: sappiamo che, come siete partecipi delle sofferenze, così lo siete anche della consolazione.
+
+### Vangelo
+
+*Lc 11, 27b-28*
+
+**Lettura del Vangelo secondo Luca**
+
+In quel tempo. Una donna dalla folla alzò la voce e disse al Signore Gesù: «Beato il grembo che ti ha portato e il seno che ti ha allattato!». Ma egli disse: «Beati piuttosto coloro che ascoltano la parola di Dio e la osservano!».
 
 ### Per collegare la Messa alla giornata
 
 - Michea promette di radunare i dispersi e chi è stato trattato duramente: il gruppo si rimette in viaggio verso casa.
 - Paolo benedice il Dio di ogni consolazione, che consola noi perché possiamo consolare gli altri.
-- Nel Vangelo Gesù chiama beati quelli che ascoltano la Parola e la custodiscono: riprende lo Shemà del Quartiere ebraico e Maria che custodisce nel cuore, al Ponte Carlo.
+- Nel Vangelo Gesù chiama beati quelli che ascoltano la parola di Dio e la osservano. Il verbo greco usato da Luca vuol dire anche «custodire»: riprende lo Shemà del Quartiere ebraico e Maria che custodisce nel cuore, al Ponte Carlo.
 
 <div class="campo" data-id="messa-30" data-label="Una parola della Messa che mi porto via"></div>
 
@@ -112,7 +104,7 @@ Fu beatificato nel 1721 e canonizzato nel 1729. La sua festa è il 16 maggio. È
 
 **Un segreto che libera.** Nella Chiesa il segreto della confessione è inviolabile: il prete non può rivelare nulla, a nessuno, mai. Secondo la tradizione Giovanni Nepomuceno è morto proprio per questo. Per questo possiamo dire tutto di noi a Dio senza paura: quello che diciamo nella confessione non diventerà mai un'arma contro di noi. È un luogo sicuro, dove possiamo essere sinceri fino in fondo e uscire più leggeri.
 
-**Maria custodiva.** Nell'Ottava di Natale il Vangelo ci mostra Maria che «custodiva tutte queste cose, meditandole nel suo cuore». Maria non capiva tutto: i pastori, gli angeli, la mangiatoia, la fuga in Egitto. Non ha buttato via niente e non ha preteso di spiegare subito tutto: ha conservato, e ha lasciato che le cose maturassero. Custodire non vuol dire chiudere, ma fare spazio. Anche questo viaggio ci lascia molte cose da custodire: un luogo, una parola, una domanda, un volto. Non tutto va raccontato o postato subito; alcune cose hanno bisogno di restare nel cuore per diventare nostre. Oggi, nel Vangelo della Messa, Gesù ha chiamato beati proprio quelli che ascoltano la parola di Dio e la custodiscono.
+**Maria custodiva.** Nell'Ottava di Natale il Vangelo ci mostra Maria che «custodiva tutte queste cose, meditandole nel suo cuore». Maria non capiva tutto: i pastori, gli angeli, la mangiatoia, la fuga in Egitto. Non ha buttato via niente e non ha preteso di spiegare subito tutto: ha conservato, e ha lasciato che le cose maturassero. Custodire non vuol dire chiudere, ma fare spazio. Anche questo viaggio ci lascia molte cose da custodire: un luogo, una parola, una domanda, un volto. Non tutto va raccontato o postato subito; alcune cose hanno bisogno di restare nel cuore per diventare nostre. Oggi, nel Vangelo della Messa, Gesù ha chiamato beati quelli che ascoltano la parola di Dio e la osservano: nel greco di Luca è lo stesso verbo che vuol dire «custodire».
 
 **Custoditi, per custodire.** Gesù dice che perfino i capelli del nostro capo sono contati: Dio custodisce ciascuno con un'attenzione che arriva ai dettagli. Prima di custodire gli altri, possiamo lasciarci custodire. In questi giorni lo abbiamo visto in tanti modi: i nomi della Sinagoga Pinkas, la nonna di Venceslao, il silenzio di Giovanni, il Bambino di Praga; e a Norimberga, davanti alla Frauenkirche costruita sulle rovine della sinagoga, abbiamo capito che anche la memoria ha bisogno di custodi. Adesso, tornando a casa, tocca a noi: custodire le confidenze degli amici, le persone che ci sono affidate, la fede ricevuta. Come il ponte, che da più di sei secoli tiene unite due rive.
 

@@ -34,4 +34,4 @@ Gli appunti restano solo sul telefono di ciascuno (memoria locale del browser) e
 
 ## Testi
 
-Le Lodi e la Compieta seguono la Liturgia delle Ore ambrosiana. Le letture della Messa sono in traduzione di servizio, preparata per questo libretto; nella celebrazione si usa il Lezionario ambrosiano. Le citazioni bibliche brevi delle riflessioni sono dalla traduzione CEI 2008. Le mappe sono schemi indicativi.
+Le letture della Messa sono quelle del Lezionario ambrosiano; le Lodi e la Compieta seguono la Liturgia delle Ore ambrosiana. Le citazioni bibliche brevi delle riflessioni sono dalla traduzione CEI 2008. Le mappe sono schemi indicativi.
