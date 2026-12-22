@@ -192,7 +192,10 @@ h1, h2, h3, h4 { font-family: var(--display); line-height: 1.2; letter-spacing: 
 .ponte .arco:focus-visible .vano { stroke: var(--oro); stroke-width: 3; }
 .stato { margin: .9rem 0 0; font-family: var(--display); font-size: .86rem; line-height: 1.4; color: #fff; }
 .stato em { font-style: normal; color: var(--oro); }
-.scorciatoie { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.scorciatoie { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin-top: 1.1rem; }
+.scorciatoie .pulsante { justify-content: center; padding: .85rem 1rem; font-size: .92rem; }
+.scorciatoie .pulsante svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linejoin: round; stroke-linecap: round; }
+.scorciatoie .pulsante.intero { grid-column: 1 / -1; }
 .pulsante {
   display: inline-flex; align-items: center; gap: .45rem; border: 0; cursor: pointer; text-decoration: none;
   font-family: var(--display); font-size: .8rem; font-weight: 600; padding: .7rem 1rem; border-radius: 12px;

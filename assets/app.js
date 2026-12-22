@@ -227,10 +227,10 @@
     const st = testoStato(oggi);
     let pulsanti = "";
     if (st.giorno) {
-      pulsanti = `<a class="pulsante" href="#/visite/${st.giorno}">${st.prima ? "Scopri le visite" : "Le visite di oggi"}</a>` +
-        `<a class="pulsante secondario" href="#/riflettere/${st.prima ? 27 : st.giorno}">${st.prima ? "La preghiera della partenza" : "La preghiera di oggi"}</a>`;
+      pulsanti = `<a class="pulsante" href="#/visite/${st.giorno}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Visita</a>` +
+        `<a class="pulsante secondario" href="#/riflettere/${st.prima ? 27 : st.giorno}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 4.6L18.8 8l-3.7 3.2 1.1 4.8L12 13.5 7.8 16l1.1-4.8L5.2 8l4.9-.4z"/></svg>Prega</a>`;
     } else if (st.appunti) {
-      pulsanti = `<a class="pulsante" href="#/appunti">I miei appunti</a>`;
+      pulsanti = `<a class="pulsante intero" href="#/appunti">I miei appunti</a>`;
     }
     vista.innerHTML = `
       <div class="copertina"><div class="copertina-int">
