@@ -351,7 +351,7 @@ details.sfida summary::-webkit-details-marker { display: none; }
 .sfida-titolo::before { content: "★"; color: var(--oro-scuro); margin-right: .45rem; }
 .sfida-conto { font-family: var(--display); font-size: .74rem; font-weight: 600; background: var(--oro); color: var(--notte); border-radius: 999px; padding: .25rem .6rem; white-space: nowrap; }
 details.sfida[open] summary { border-bottom: 1px solid var(--linea); }
-.sfida-intro { margin: .8rem 1.1rem .2rem; font-size: .92rem; color: var(--testo-tenue); }
+details.sfida p.sfida-intro { margin: .85rem 1.1rem .3rem; font-size: .92rem; line-height: 1.45; color: var(--testo-tenue); }
 details.sfida ul { list-style: none; margin: 0; padding: .4rem 1.1rem 1rem; }
 details.sfida li { display: flex; align-items: flex-start; justify-content: space-between; gap: .6rem; padding: .55rem 0; border-bottom: 1px solid var(--linea); }
 details.sfida li:last-child { border-bottom: 0; }
@@ -359,7 +359,7 @@ details.sfida label { display: flex; gap: .7rem; align-items: flex-start; cursor
 details.sfida input[type="checkbox"] { flex: none; width: 1.3rem; height: 1.3rem; margin: .1rem 0 0; accent-color: var(--oro-scuro); }
 details.sfida input:checked + .sfida-testo { color: var(--testo-tenue); text-decoration: line-through; text-decoration-color: var(--oro); }
 .sfida-scheda { flex: none; font-family: var(--display); font-size: .68rem; padding-top: .2rem; }
-.sfida-fine { margin: 0 1.1rem 1rem; padding: .7rem .9rem; border-radius: 12px; background: var(--notte); color: var(--oro); font-family: var(--display); font-size: .85rem; font-weight: 600; }
+details.sfida p.sfida-fine { margin: 0 1.1rem 1rem; padding: .7rem .9rem; border-radius: 12px; background: var(--notte); color: var(--oro); font-family: var(--display); font-size: .85rem; font-weight: 600; }
 details.sfida.completa { border-color: var(--notte); }
 
 /* ---------- in viaggio ---------- */
