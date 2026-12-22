@@ -2,6 +2,21 @@
 
 <p class="suggerimento">Tocca un numero sulla mappa per leggere la scheda di quel luogo.</p>
 
+<div class="sfida" data-id="sfida-28">
+
+- Il mosaico semicircolare sopra l'ingresso della Casa Municipale {3}
+- La statuetta della Madonna nera sull'angolo della casa cubista {5}
+- L'aureola dorata della Madonna tra le torri di Týn, fatta con l'oro del calice hussita {6}
+- La striscia di ottone del meridiano di Praga nel selciato della piazza {7}
+- Le 27 croci davanti al Municipio, senza calpestarle {8}
+- Il gallo d'oro che canta alla fine dello spettacolo dell'Orologio {8}
+- Il santo del giorno del tuo compleanno sul calendario di Mánes {8}
+- La statua di Kafka seduto sulle spalle di un abito vuoto {12}
+- La lapide con il leone di Rabbi Löw {15}
+- L'orologio con le lettere ebraiche, le cui lancette girano al contrario {19}
+
+</div>
+
 ## Mattina: la Città Vecchia {.rosso}
 
 L’Orologio astronomico misura il tempo dal 1410 ed è il più antico del suo genere ancora in funzione. Arriviamo qui negli ultimi giorni dell’anno: il momento giusto per chiederci come abbiamo vissuto il tempo che ci è stato dato.

@@ -166,13 +166,13 @@
   }
 
   /* ---------------- copertina: il ponte dei giorni ---------------- */
-  function ponteSvg(oggi) {
+  function ponteSvg(oggi, tutti = false) {
     const W = 360, x0 = 20, passo = 64, r = 24, imposta = 118, fondo = 150;
     let vani = "", arcate = "", statue = "";
     GIORNI.forEach((g, i) => {
       const cx = x0 + passo * i + passo / 2;
       vani += ` M${cx - r},${fondo} V${imposta} A${r},${r} 0 0 1 ${cx + r},${imposta} V${fondo} Z`;
-      const stato = oggi === null ? (adesso() < new Date(2026, 11, 27) ? "futuro" : "passato") : g.n < oggi ? "passato" : g.n === oggi ? "oggi" : "futuro";
+      const stato = tutti ? "oggi" : oggi === null ? (adesso() < new Date(2026, 11, 27) ? "futuro" : "passato") : g.n < oggi ? "passato" : g.n === oggi ? "oggi" : "futuro";
       const riemp = stato === "oggi" ? "#e2ad3f" : "transparent";
       const colNum = stato === "oggi" ? "#13213f" : stato === "passato" ? "#7f90b6" : "#ffffff";
       arcate += `<g class="arco" tabindex="0" role="link" data-giorno="${g.n}" aria-label="${g.nome} ${g.n} dicembre">` +
@@ -238,7 +238,7 @@
         <p class="sotto"><b>Vacanza invernale a Praga e Norimberga</b><br>28–30 dicembre 2026, Gruppo Giovani della CP Madonna del Carmine, Luino</p>
         ${ponteSvg(oggi)}
         <p class="stato">${st.html}</p>
-        <div class="scorciatoie">${pulsanti}</div>
+        <div class="scorciatoie">${pulsanti}<a class="pulsante secondario" href="#/viaggio/perso">Se mi perdo</a></div>
       </div></div>
       <div class="colonna" id="programma-corpo"><p class="caricamento">Carico il programma…</p></div>`;
     $$(".arco", vista).forEach((a) => {
@@ -384,6 +384,7 @@
       el.innerHTML = `<span class="numero${extra}" aria-hidden="true">${esc(chiave)}</span><span>${el.innerHTML}</span>`;
     }
     for (const div of $$(".mappa", box)) await preparaMappa(div, n);
+    for (const d of $$("div.sfida", box)) preparaSfida(d, n);
     attivaCampi(box, { g: n, p: `#/visite/${n}` });
     const corpo = $("#visite-corpo", vista);
     corpo.innerHTML = ""; corpo.appendChild(box);
@@ -402,10 +403,20 @@
     svg.setAttribute("role", "img");
     svg.setAttribute("aria-label", div.dataset.alt || "Mappa");
     collegaTappe(svg, giorno, false);
+    const comandi = document.createElement("div");
+    comandi.className = "mappa-comandi";
+    if (navigator.geolocation && svg.dataset.lon0) {
+      const dove = document.createElement("button");
+      dove.type = "button"; dove.className = "mappa-dove"; dove.textContent = "Dove sono"; dove.setAttribute("aria-pressed", "false");
+      dove.addEventListener("click", cambiaPosizione);
+      comandi.appendChild(dove);
+    }
     const btn = document.createElement("button");
     btn.type = "button"; btn.className = "mappa-ingrandisci"; btn.textContent = "Ingrandisci";
     btn.addEventListener("click", () => apriZoom(svg, giorno, `Mappa del ${giorno} dicembre`));
-    div.appendChild(btn);
+    comandi.appendChild(btn);
+    div.appendChild(comandi);
+    if (guardaPos !== null) { disegnaPosizione(); bottoniPosizione(ultimaPos ? "acceso" : "cerco"); }
   }
   function collegaTappe(svg, giorno, chiudiZoom) {
     $$(".stop", svg).forEach((s) => {
@@ -425,6 +436,12 @@
     document.body.style.overflow = "hidden";
     area.scrollLeft = (area.scrollWidth - area.clientWidth) / 2;
     area.scrollTop = (area.scrollHeight - area.clientHeight) / 2;
+    const io = copia.querySelector(".io .punto");
+    if (io && io.closest(".io").style.display !== "none") {
+      const r = io.getBoundingClientRect(), ra = area.getBoundingClientRect();
+      area.scrollLeft += r.left + r.width / 2 - (ra.left + ra.width / 2);
+      area.scrollTop += r.top + r.height / 2 - (ra.top + ra.height / 2);
+    }
     $("#zoom-chiudi").focus();
   }
   function chiudiLoZoom() { $("#zoom").hidden = true; document.body.style.overflow = ""; }
@@ -538,7 +555,8 @@
     const condividi = navigator.share ? '<button class="pulsante" type="button" data-azione="condividi">Condividi</button>' : "";
     vista.innerHTML = `<div class="colonna">
       <div class="titolo-pagina"><h1>I miei appunti</h1>
-      <p>Restano solo su questo telefono, in questo browser. Prima di cancellare i dati del browser o di cambiare telefono, scaricali.</p></div>
+      <p>Restano solo su questo telefono, in questo browser. Prima di cancellare i dati del browser o di cambiare telefono, scaricali.</p>
+      <p style="margin-top:1rem"><a class="pulsante" href="#/diario">Apri il mio diario del viaggio</a></p></div>
       ${gruppi.length ? `<div class="appunti-azioni">${condividi}
         <button class="pulsante ${condividi ? "contorno" : ""}" type="button" data-azione="scarica">Scarica come testo</button>
         <button class="pulsante contorno" type="button" data-azione="copia">Copia</button></div>` : ""}
@@ -580,26 +598,278 @@
     };
   }
 
+  /* ---------------- sfide del giorno ---------------- */
+  const CHIAVE_SFIDE = "sulponte.sfide.v1";
+  const sfide = {
+    tutte() { try { return JSON.parse(memoria.get(CHIAVE_SFIDE, "{}")) || {}; } catch (e) { return {}; } },
+    segna(k, si, meta) {
+      const t = this.tutte();
+      if (si) t[k] = Object.assign({ t: Date.now() }, meta); else delete t[k];
+      memoria.set(CHIAVE_SFIDE, JSON.stringify(t));
+    },
+    totali() { try { return JSON.parse(memoria.get(CHIAVE_SFIDE + ".totali", "{}")) || {}; } catch (e) { return {}; } },
+    registraTotale(id, n) { const t = this.totali(); t[id] = n; memoria.set(CHIAVE_SFIDE + ".totali", JSON.stringify(t)); },
+  };
+  function preparaSfida(div, giorno) {
+    const id = div.dataset.id;
+    const voci = $$("li", div);
+    const fatte = sfide.tutte();
+    sfide.registraTotale(id, voci.length);
+    const righe = voci.map((li, i) => {
+      let html = li.innerHTML.trim(), link = "";
+      const m = html.match(/\s*\{([^}]+)\}\s*$/);
+      if (m) { html = html.slice(0, m.index); link = `<a class="sfida-scheda" href="#/visite/${giorno}/${idTappa(m[1].trim())}">scheda</a>`; }
+      const k = `${id}-${i + 1}`;
+      return `<li><label><input type="checkbox" data-k="${k}" ${fatte[k] ? "checked" : ""}><span class="sfida-testo">${html}</span></label>${link}</li>`;
+    }).join("");
+    const det = document.createElement("details");
+    det.className = "sfida";
+    det.innerHTML = `<summary><span class="sfida-titolo">La sfida del giorno</span><span class="sfida-conto"></span></summary>
+      <p class="sfida-intro">Cerca questi dettagli durante le visite e spuntali quando li trovi.</p>
+      <ul>${righe}</ul><p class="sfida-fine" hidden>Sfida completata: hai trovato tutto!</p>`;
+    const aggiorna = () => {
+      const n = $$("input:checked", det).length;
+      $(".sfida-conto", det).textContent = `${n} su ${voci.length}`;
+      $(".sfida-fine", det).hidden = n < voci.length;
+      det.classList.toggle("completa", n === voci.length);
+      return n;
+    };
+    det.addEventListener("change", (e) => {
+      const c = e.target.closest("input[data-k]");
+      if (!c) return;
+      sfide.segna(c.dataset.k, c.checked, { g: giorno, l: c.parentElement.querySelector(".sfida-testo").textContent.trim() });
+      if (aggiorna() === voci.length && c.checked) avvisa("Sfida completata!");
+    });
+    aggiorna();
+    div.replaceWith(det);
+  }
+
+  /* ---------------- dove sono, sulle mappe ---------------- */
+  const SVGNS = "http://www.w3.org/2000/svg";
+  let guardaPos = null, ultimaPos = null, avvisatoFuori = false;
+  function geoDi(svg) {
+    const d = svg.dataset;
+    return { lon0: +d.lon0, lat1: +d.lat1, s: +d.s, ox: +d.ox, oy: +d.oy, kx: +d.kx, ky: +d.ky };
+  }
+  function disegnaPosizione() {
+    let fuori = null;
+    for (const svg of $$("svg[data-lon0]")) {
+      let io = svg.querySelector(".io");
+      if (!ultimaPos) { if (io) io.remove(); continue; }
+      const g = geoDi(svg), { latitude: la, longitude: lo, accuracy: acc } = ultimaPos.coords;
+      const x = g.ox + (lo - g.lon0) * g.kx * g.s, y = g.oy + (g.lat1 - la) * g.ky * g.s;
+      const vb = svg.viewBox.baseVal;
+      const dentro = x >= vb.x && x <= vb.x + vb.width && y >= vb.y && y <= vb.y + vb.height;
+      if (!io) {
+        io = document.createElementNS(SVGNS, "g");
+        io.setAttribute("class", "io");
+        for (const c of ["alone", "punto"]) { const el = document.createElementNS(SVGNS, "circle"); el.setAttribute("class", c); io.appendChild(el); }
+        svg.appendChild(io);
+      }
+      io.style.display = dentro ? "" : "none";
+      const [alone, punto] = io.querySelectorAll("circle");
+      alone.setAttribute("r", Math.min(Math.max(acc * g.s, 16), 420).toFixed(1));
+      punto.setAttribute("r", "11");
+      for (const c of [alone, punto]) { c.setAttribute("cx", x.toFixed(1)); c.setAttribute("cy", y.toFixed(1)); }
+      if (!dentro && fuori === null) {
+        const lonC = g.lon0 + (vb.x + vb.width / 2 - g.ox) / (g.kx * g.s), latC = g.lat1 - (vb.y + vb.height / 2 - g.oy) / (g.ky * g.s);
+        fuori = Math.hypot((lo - lonC) * g.kx, (la - latC) * g.ky) / 1000;
+      }
+    }
+    if (fuori !== null && !avvisatoFuori) {
+      avvisatoFuori = true;
+      avvisa(fuori < 10 ? `Sei fuori da questa mappa, a circa ${fuori.toFixed(1).replace(".", ",")} km dalla zona` : `Sei fuori da questa mappa, a circa ${Math.round(fuori)} km`);
+    }
+  }
+  function bottoniPosizione(stato) {
+    $$(".mappa-dove").forEach((b) => {
+      b.classList.toggle("attivo", stato !== "spento");
+      b.setAttribute("aria-pressed", String(stato !== "spento"));
+      b.textContent = stato === "cerco" ? "Cerco…" : stato === "acceso" ? "Nascondi posizione" : "Dove sono";
+    });
+  }
+  function fermaPosizione() {
+    if (guardaPos !== null && navigator.geolocation) navigator.geolocation.clearWatch(guardaPos);
+    guardaPos = null; ultimaPos = null;
+    disegnaPosizione(); bottoniPosizione("spento");
+  }
+  function cambiaPosizione() {
+    if (guardaPos !== null) { fermaPosizione(); return; }
+    if (!navigator.geolocation) { avvisa("Questo telefono non permette di trovare la posizione"); return; }
+    avvisatoFuori = false;
+    bottoniPosizione("cerco");
+    guardaPos = navigator.geolocation.watchPosition(
+      (p) => { ultimaPos = p; bottoniPosizione("acceso"); disegnaPosizione(); },
+      (err) => {
+        if (err.code === 1) { fermaPosizione(); avvisa("Per vedere dove sei, consenti la posizione al browser nelle impostazioni del telefono"); return; }
+        // segnale debole o in attesa: si continua a cercare, senza spegnere
+        if (!ultimaPos) avvisa("Sto ancora cercando la posizione: all'aperto il segnale è migliore");
+      },
+      { enableHighAccuracy: true, maximumAge: 15000, timeout: 30000 });
+  }
+
+  /* ---------------- in viaggio: se mi perdo, frasi utili, convertitore ---------------- */
+  const CHIAVE_CAMBIO = "sulponte.cambio";
+  let vociSintesi = [];
+  const caricaVoci = () => { vociSintesi = window.speechSynthesis ? speechSynthesis.getVoices() : []; };
+  if (window.speechSynthesis) {
+    caricaVoci();
+    if (speechSynthesis.addEventListener) speechSynthesis.addEventListener("voiceschanged", caricaVoci);
+  }
+  function parla(testo, codice, lingua, btn) {
+    if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) { avvisa("Questo browser non sa leggere ad alta voce: segui la pronuncia scritta"); return; }
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(testo);
+    u.lang = codice; u.rate = 0.8;
+    const cod = codice.toLowerCase(), pref = cod.slice(0, 2);
+    const voce = vociSintesi.find((v) => v.lang.toLowerCase().replace("_", "-") === cod) || vociSintesi.find((v) => v.lang.toLowerCase().startsWith(pref));
+    if (voce) u.voice = voce;
+    else if (vociSintesi.length) avvisa(`Sul telefono manca una voce in ${lingua.toLowerCase()}: la pronuncia potrebbe non essere giusta`);
+    $$(".parla.attivo").forEach((b) => b.classList.remove("attivo"));
+    btn.classList.add("attivo");
+    u.onend = u.onerror = () => btn.classList.remove("attivo");
+    speechSynthesis.speak(u);
+  }
+  const numero = (s) => parseFloat(String(s).replace(/\s/g, "").replace(",", "."));
+  const formato = (n, cifre = 2) => isFinite(n) ? n.toLocaleString("it-IT", { minimumFractionDigits: 0, maximumFractionDigits: cifre }) : "";
+  const ALTOPARLANTE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>';
+
+  async function vistaViaggio(vista) {
+    const dati = JSON.parse(await scarica("contenuti/viaggio.json"));
+    const a = dati.alloggio, don = dati.don;
+    const tel = (t) => "tel:" + t.replace(/[^+\d]/g, "");
+    const frasi = dati.frasi.map((gr, gi) => `
+      <div class="frasi-gruppo">
+        <h3>${esc(gr.lingua)}<small>per ${esc(gr.dove)}</small></h3>
+        ${gr.nota ? `<p class="frasi-nota">${esc(gr.nota)}</p>` : ""}
+        <ul class="frasi">${gr.voci.map((v, vi) => `
+          <li><button type="button" class="parla" data-g="${gi}" data-v="${vi}" aria-label="Ascolta: ${esc(v.testo)}">${ALTOPARLANTE}</button>
+            <div><b lang="${esc(gr.codice)}">${esc(v.testo)}</b><span class="frase-it">${esc(v.it)}</span><span class="frase-pron">si legge: ${esc(v.pronuncia)}</span></div></li>`).join("")}
+        </ul>
+      </div>`).join("");
+    vista.innerHTML = `<div class="colonna">
+      <div class="titolo-pagina"><h1>In viaggio</h1><p>Le cose utili da avere sempre a portata di mano, anche senza rete.</p></div>
+
+      <section class="perso" id="perso">
+        <h2>Se mi perdo</h2>
+        <ol class="passi">
+          <li><b>Fermati e resta dove sei.</b> Ci si ritrova più facilmente se almeno uno sta fermo.</li>
+          <li><b>Chiama il don.</b><a class="pulsante" href="${tel(don.telefono)}">Chiama ${esc(don.nome)}</a></li>
+          <li><b>Se devi tornare all'ostello,</b> prendi un taxi e mostra l'indirizzo all'autista.<button type="button" class="pulsante contorno" data-azione="tassista">Mostra al tassista</button></li>
+          <li><b>In caso di emergenza</b> chiama il <a href="tel:112">112</a>: vale in Repubblica Ceca e in Germania.</li>
+        </ol>
+        <div class="indirizzo">
+          <b>${esc(a.nome)}</b><span>${esc(a.indirizzo)}</span><span>${esc(a.citta)}</span>
+          <a href="${tel(a.telefono)}">Ostello: ${esc(a.telefono)}</a>
+        </div>
+      </section>
+
+      <section class="strumento" id="frasi">
+        <h2>Frasi utili</h2>
+        <p class="strumento-intro">Tocca l'altoparlante per sentire la frase. La voce è quella del telefono: se manca la lingua, segui la pronuncia scritta.</p>
+        ${frasi}
+      </section>
+
+      <section class="strumento" id="convertitore">
+        <h2>Convertitore</h2>
+        <div class="cambio-campi">
+          <label>Corone<span class="valuta">Kč</span><input type="text" inputmode="decimal" id="czk" autocomplete="off" placeholder="0"></label>
+          <label>Euro<span class="valuta">€</span><input type="text" inputmode="decimal" id="eur" autocomplete="off" placeholder="0"></label>
+        </div>
+        <div class="cambio-rapidi">${[50, 100, 200, 500, 1000].map((v) => `<button type="button" data-czk="${v}">${v} Kč</button>`).join("")}</div>
+        <div class="cambio-tasso">
+          <label for="tasso">Cambio: 1 € =</label><input type="text" inputmode="decimal" id="tasso" autocomplete="off"><span>Kč</span>
+          <button type="button" class="testo-link" data-azione="tasso-originale">Ripristina</button>
+        </div>
+        <p class="cambio-nota">${esc(dati.cambio.nota)}</p>
+      </section>
+    </div>`;
+
+    $$(".parla", vista).forEach((b) => b.addEventListener("click", () => {
+      const gr = dati.frasi[+b.dataset.g], v = gr.voci[+b.dataset.v];
+      parla(v.testo, gr.codice, gr.lingua, b);
+    }));
+    $('[data-azione="tassista"]', vista).addEventListener("click", () => {
+      $("#tassista-nome").textContent = a.nome;
+      $("#tassista-ind").innerHTML = `${esc(a.indirizzo)}<br>${esc(a.citta)}`;
+      $("#tassista").hidden = false; document.body.style.overflow = "hidden";
+      $("#tassista-chiudi").focus();
+    });
+
+    const czk = $("#czk", vista), eur = $("#eur", vista), tasso = $("#tasso", vista);
+    const tassoBase = dati.cambio.corone_per_euro;
+    const leggiTasso = () => { const t = numero(tasso.value); return t > 0 ? t : tassoBase; };
+    tasso.value = formato(numero(memoria.get(CHIAVE_CAMBIO, "")) || tassoBase, 3);
+    const daCorone = () => { const v = numero(czk.value); eur.value = isFinite(v) ? formato(v / leggiTasso()) : ""; };
+    const daEuro = () => { const v = numero(eur.value); czk.value = isFinite(v) ? formato(v * leggiTasso(), 0) : ""; };
+    czk.addEventListener("input", daCorone);
+    eur.addEventListener("input", daEuro);
+    tasso.addEventListener("input", () => { if (numero(tasso.value) > 0) memoria.set(CHIAVE_CAMBIO, String(numero(tasso.value))); daCorone(); });
+    $$(".cambio-rapidi button", vista).forEach((b) => b.addEventListener("click", () => { czk.value = b.dataset.czk; daCorone(); }));
+    $('[data-azione="tasso-originale"]', vista).addEventListener("click", () => { memoria.del(CHIAVE_CAMBIO); tasso.value = formato(tassoBase, 3); daCorone(); });
+  }
+  function chiudiTassista() { $("#tassista").hidden = true; document.body.style.overflow = ""; }
+  $("#tassista-chiudi").addEventListener("click", chiudiTassista);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#tassista").hidden) chiudiTassista(); });
+
+  /* ---------------- il mio diario del viaggio ---------------- */
+  const CHIAVE_NOME = "sulponte.nome";
+  const PREGHIERA_FINALE = "Signore del tempo e della storia,<br>siamo sul ponte tra un anno che finisce e uno che comincia.<br>Grazie per i giorni che ci hai dato, anche quelli faticosi.<br>Perdona quello che abbiamo sprecato.<br>Ti affidiamo l’anno nuovo:<br>rendici servitori come Venceslao,<br>custodi come Giovanni,<br>liberi come Agnese.<br>Amen.";
+  function vistaDiario(vista) {
+    const tutti = Object.entries(appunti.tutti()).map(([id, a]) => Object.assign({ id }, a)).sort((x, y) => (x.t || 0) - (y.t || 0));
+    const trovate = Object.values(sfide.tutte()), totali = sfide.totali();
+    const giorni = [27, 28, 29, 30].map((n) => {
+      const g = nomeGiorno(n);
+      const voci = tutti.filter((a) => a.g === n);
+      const sf = trovate.filter((s) => s.g === n);
+      if (!voci.length && !sf.length) return "";
+      const tema = RIFLETTERE[n] ? RIFLETTERE[n].titolo : "";
+      const righe = voci.map((a) => `<div class="diario-voce"><h4>${esc(a.l)}</h4><p>${esc(a.v.trim())}</p></div>`).join("");
+      const sfHtml = sf.length ? `<div class="diario-sfide"><h4>La sfida del giorno: ${sf.length} su ${totali[`sfida-${n}`] || sf.length}</h4><ul>${sf.map((s) => `<li>${esc(s.l)}</li>`).join("")}</ul></div>` : "";
+      return `<section class="diario-giorno"><header><b>${n}</b><div><small>${g.nome} ${n} dicembre</small><h3>${esc(tema)}</h3></div></header>${righe}${sfHtml}</section>`;
+    }).join("");
+    const nome = memoria.get(CHIAVE_NOME, "");
+    vista.innerHTML = `<div class="colonna diario">
+      <div class="diario-testa">
+        <p class="diario-sopra">Sul ponte – Praga e Norimberga, 27–31 dicembre 2026</p>
+        <h1>Il diario di <span id="diario-nome-stampa">${esc(nome) || "…"}</span></h1>
+        <label class="no-stampa diario-nome">Il tuo nome<input type="text" id="diario-nome" value="${esc(nome)}" autocomplete="given-name" placeholder="Scrivi il tuo nome"></label>
+        ${ponteSvg(31, true)}
+      </div>
+      <div class="no-stampa appunti-azioni">
+        <button class="pulsante" type="button" data-azione="stampa">Salva in PDF o stampa</button>
+        <a class="pulsante contorno" href="#/appunti">Torna agli appunti</a>
+      </div>
+      ${giorni || `<div class="vuoto no-stampa"><p>Il diario si riempie con quello che scrivi nelle domande di ogni sera e con le sfide del giorno che completi.</p></div>`}
+      <section class="diario-fine"><h3>Sul ponte tra due anni</h3><p>${PREGHIERA_FINALE}</p></section>
+    </div>`;
+    const campoNome = $("#diario-nome", vista);
+    campoNome.addEventListener("input", () => { memoria.set(CHIAVE_NOME, campoNome.value.trim()); $("#diario-nome-stampa", vista).textContent = campoNome.value.trim() || "…"; });
+    $('[data-azione="stampa"]', vista).addEventListener("click", () => window.print());
+  }
+
   /* ---------------- navigazione ---------------- */
   let ultimaVista = null;
   async function naviga() {
     const parti = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
-    const nome = ["programma", "visite", "riflettere", "appunti"].includes(parti[0]) ? parti[0] : "programma";
+    const nome = ["programma", "visite", "riflettere", "appunti", "viaggio", "diario"].includes(parti[0]) ? parti[0] : "programma";
     const chiave = parti.slice(0, 2).join("/");
     const cambioPagina = chiave !== ultimaVista;
     // si torna in cima prima di cambiare pagina, così una pagina corta non resta «sollevata»
-    const inCima = cambioPagina && !parti[2] && !(nome === "programma" && parti[1]);
+    const inCima = cambioPagina && !parti[2] && !((nome === "programma" || nome === "viaggio") && parti[1]);
     if (inCima) window.scrollTo(0, 0);
     $$(".vista").forEach((v) => { v.hidden = v.dataset.vista !== nome; });
     $$(".barra a").forEach((a) => { if (a.dataset.tab === nome) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     const bApp = $(".bottone-appunti");
-    if (nome === "appunti") bApp.setAttribute("aria-current", "page"); else bApp.removeAttribute("aria-current");
-    if (nome !== "visite") { if (osservaMappa) osservaMappa.disconnect(); mostraTornaMappa(false); }
+    if (nome === "appunti" || nome === "diario") bApp.setAttribute("aria-current", "page"); else bApp.removeAttribute("aria-current");
+    if (nome !== "visite") { if (osservaMappa) osservaMappa.disconnect(); mostraTornaMappa(false); if (guardaPos !== null) fermaPosizione(); }
     const vista = $(`#vista-${nome}`);
     try {
       if (nome === "programma") await vistaProgramma(vista, parti[1]);
       else if (nome === "visite") await vistaVisite(vista, parti[1], parti[2]);
       else if (nome === "riflettere") await vistaRiflettere(vista, parti[1], parti[2]);
+      else if (nome === "viaggio") { await vistaViaggio(vista); if (parti[1]) { const t = document.getElementById(parti[1]); if (t) t.scrollIntoView({ block: "start" }); } }
+      else if (nome === "diario") vistaDiario(vista);
       else vistaAppunti(vista);
     } catch (e) {
       vista.innerHTML = `<div class="colonna"><div class="vuoto" style="margin-top:2rem"><p>Questa pagina non si è caricata. Se sei senza rete, aprila una volta con la connessione: poi resterà disponibile anche offline.</p></div></div>`;
@@ -607,7 +877,7 @@
     }
     if (inCima) window.scrollTo(0, 0);
     ultimaVista = chiave;
-    document.title = { programma: "Sul ponte – Praga 2026", visite: "Visite – Sul ponte", riflettere: "Per riflettere – Sul ponte", appunti: "I miei appunti – Sul ponte" }[nome];
+    document.title = { programma: "Sul ponte – Praga 2026", visite: "Visite – Sul ponte", riflettere: "Per riflettere – Sul ponte", appunti: "I miei appunti – Sul ponte", viaggio: "In viaggio – Sul ponte", diario: "Il mio diario – Sul ponte" }[nome];
   }
   window.addEventListener("hashchange", naviga);
   naviga();

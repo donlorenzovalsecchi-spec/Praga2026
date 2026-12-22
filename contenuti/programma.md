@@ -16,7 +16,7 @@ Praga vive di ponti. Uniscono il Castello e la Città Vecchia, il quartiere cris
 
 **Santa Messa.** Orario e luogo verranno comunicati durante il viaggio.
 
-**Sera.** Sistemazione all'A&O Praha Rea. Riflessione della sera, «Contare i giorni», e Compieta.
+**Sera.** Sistemazione all'A&O Praha Rhea. Riflessione della sera, «Contare i giorni», e Compieta.
 
 ## Martedì 29 dicembre {#g29}
 
@@ -51,7 +51,7 @@ Dal 28 al 30 celebriamo ogni giorno la Messa: il 29 alle 13.15 nella chiesa di S
 
 ## Informazioni pratiche {#info}
 
-- **Alloggio:** A&O Praha Rea
+- **Alloggio:** A&O Praha Rhea, V Úžlabině 3068/19, Praha 10 – Strašnice
 - **Accompagnatori:** Don Lorenzo Valsecchi, [333 651 4096](tel:+393336514096)
 - **Documenti:** carta d'identità valida per l'espatrio e tessera sanitaria.
 - **Valuta:** corona ceca (CZK) a Praga, euro a Norimberga. Il fuso orario è lo stesso dell'Italia.

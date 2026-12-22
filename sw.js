@@ -1,5 +1,5 @@
 /* Sul ponte – service worker: tiene l'app disponibile anche senza rete */
-const VERSIONE = "sulponte-v11";
+const VERSIONE = "sulponte-v12";
 const FILE = [
   "./",
   "index.html",
@@ -23,6 +23,7 @@ const FILE = [
   "contenuti/riflettere-28.md",
   "contenuti/riflettere-29.md",
   "contenuti/riflettere-30.md",
+  "contenuti/viaggio.json",
   "contenuti/visite-28.md",
   "contenuti/visite-29.md",
   "contenuti/visite-30.md",
@@ -38,7 +39,7 @@ const FILE = [
 
 // I testi (Markdown) e la pagina si chiedono prima alla rete, così le modifiche
 // arrivano subito; senza rete, o se la rete è troppo lenta, si usa la copia salvata.
-const PRIMA_LA_RETE = (url) => url.pathname.endsWith(".md") || url.pathname.endsWith("/") || url.pathname.endsWith(".html");
+const PRIMA_LA_RETE = (url) => url.pathname.endsWith(".md") || url.pathname.endsWith(".json") || url.pathname.endsWith("/") || url.pathname.endsWith(".html");
 const ATTESA_MAX = 3500;
 
 self.addEventListener("install", (e) => {

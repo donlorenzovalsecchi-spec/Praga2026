@@ -1,0 +1,61 @@
+{
+  "cambio": {
+    "corone_per_euro": 24.3,
+    "nota": "Cambio indicativo di dicembre 2026. Se cambi i soldi, scrivi qui il cambio che ti hanno dato."
+  },
+  "alloggio": {
+    "nome": "A&O Praha Rhea",
+    "indirizzo": "V Úžlabině 3068/19",
+    "citta": "108 00 Praha 10 – Strašnice",
+    "telefono": "+420 222 767 615"
+  },
+  "don": {
+    "nome": "Don Lorenzo",
+    "telefono": "+39 333 651 4096"
+  },
+  "frasi": [
+    {
+      "lingua": "Ceco",
+      "dove": "Praga",
+      "codice": "cs-CZ",
+      "nota": "In ceco l'accento cade sempre sulla prima sillaba.",
+      "voci": [
+        { "testo": "Ahoj!", "it": "Ciao!", "pronuncia": "àhoi" },
+        { "testo": "Dobrý den.", "it": "Buongiorno.", "pronuncia": "dòbrii den" },
+        { "testo": "Dobrý večer.", "it": "Buonasera.", "pronuncia": "dòbrii vècer" },
+        { "testo": "Děkuji.", "it": "Grazie.", "pronuncia": "diékuii" },
+        { "testo": "Prosím.", "it": "Per favore. Prego.", "pronuncia": "pròsiim" },
+        { "testo": "Promiňte.", "it": "Mi scusi.", "pronuncia": "pròmignte" },
+        { "testo": "Ano. Ne.", "it": "Sì. No.", "pronuncia": "àno. ne" },
+        { "testo": "Kolik to stojí?", "it": "Quanto costa?", "pronuncia": "kòlik to stòii" },
+        { "testo": "Zaplatím, prosím.", "it": "Il conto, per favore.", "pronuncia": "zàplatiim, pròsiim" },
+        { "testo": "Kde je toaleta?", "it": "Dov'è il bagno?", "pronuncia": "gde ie tòaleta" },
+        { "testo": "Mluvíte anglicky?", "it": "Parla inglese?", "pronuncia": "mlùviite ànglitski" },
+        { "testo": "Nemluvím česky.", "it": "Non parlo ceco.", "pronuncia": "nèmluviim cèski" },
+        { "testo": "Ztratil jsem se. Ztratila jsem se.", "it": "Mi sono perso. Mi sono persa.", "pronuncia": "ztràtil sem se. ztràtila sem se" },
+        { "testo": "Pomoc!", "it": "Aiuto!", "pronuncia": "pòmots" },
+        { "testo": "Na zdraví!", "it": "Salute! (per brindare)", "pronuncia": "na zdràvii" },
+        { "testo": "Na shledanou.", "it": "Arrivederci.", "pronuncia": "na skhlèdanou" }
+      ]
+    },
+    {
+      "lingua": "Tedesco",
+      "dove": "Norimberga",
+      "codice": "de-DE",
+      "nota": "",
+      "voci": [
+        { "testo": "Guten Tag!", "it": "Buongiorno!", "pronuncia": "gùten tak" },
+        { "testo": "Danke schön.", "it": "Grazie mille.", "pronuncia": "dànke sciöön" },
+        { "testo": "Bitte.", "it": "Per favore. Prego.", "pronuncia": "bìtte" },
+        { "testo": "Entschuldigung.", "it": "Mi scusi.", "pronuncia": "entsciùldigung" },
+        { "testo": "Was kostet das?", "it": "Quanto costa?", "pronuncia": "vas kòstet das" },
+        { "testo": "Die Rechnung, bitte.", "it": "Il conto, per favore.", "pronuncia": "di rèchnung, bìtte" },
+        { "testo": "Wo ist die Toilette?", "it": "Dov'è il bagno?", "pronuncia": "vo ist di toalètte" },
+        { "testo": "Sprechen Sie Englisch?", "it": "Parla inglese?", "pronuncia": "sprèchen si ènglisc" },
+        { "testo": "Drei im Weggla, bitte!", "it": "Tre salsicce nel panino, per favore! (in dialetto di Norimberga)", "pronuncia": "drai im vègla, bìtte" },
+        { "testo": "Prost!", "it": "Salute! (per brindare)", "pronuncia": "prost" },
+        { "testo": "Auf Wiedersehen!", "it": "Arrivederci!", "pronuncia": "auf vìdersee-en" }
+      ]
+    }
+  ]
+}

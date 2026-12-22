@@ -2,6 +2,22 @@
 
 <p class="suggerimento">Tocca un numero sulla mappa per leggere la scheda di quel luogo.</p>
 
+<div class="sfida" data-id="sfida-29">
+
+- I tre ritratti di Masaryk sul Palazzo Salm {1}
+- La data 1614 scolpita sulla Porta di Mattia {2}
+- I «Giganti» che combattono sui pilastri del cancello {2}
+- Il mosaico del Giudizio universale sopra la Porta d'Oro {3}
+- Le due torri bianche dietro la facciata rossa di San Giorgio {5}
+- La casetta numero 22 del Vicolo d'Oro, dove scriveva Kafka {6}
+- Dalla terrazza, le torri di Týn e la Torre delle Polveri che hai visto ieri {7}
+- Un'insegna antica in via Nerudova, come i due soli o i tre violini {8}
+- I due Mori che reggono il balcone del Palazzo Morzin {8}
+- La piccola croce con le cinque stelle sul parapetto del ponte {★}
+- La testa del Barbuto nel muro dell'argine, che misurava le piene {10}
+
+</div>
+
 ## Mattina: il Castello {.rosso}
 
 Il Castello è il cuore della storia boema da oltre mille anni. Qui la fede cristiana del popolo ceco ha due volti: santa Ludmilla e suo nipote, san Venceslao.

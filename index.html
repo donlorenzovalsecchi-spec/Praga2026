@@ -41,6 +41,8 @@
     <section class="vista" id="vista-visite" data-vista="visite" hidden></section>
     <section class="vista" id="vista-riflettere" data-vista="riflettere" hidden></section>
     <section class="vista" id="vista-appunti" data-vista="appunti" hidden></section>
+    <section class="vista" id="vista-viaggio" data-vista="viaggio" hidden></section>
+    <section class="vista" id="vista-diario" data-vista="diario" hidden></section>
   </main>
 
   <nav class="barra" aria-label="Sezioni">
@@ -56,7 +58,21 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 4.6L18.8 8l-3.7 3.2 1.1 4.8L12 13.5 7.8 16l1.1-4.8L5.2 8l4.9-.4z"/><path d="M5 21h14"/></svg>
       <span>Per riflettere</span>
     </a>
+    <a href="#/viaggio" data-tab="viaggio">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>
+      <span>In viaggio</span>
+    </a>
   </nav>
+
+  <div class="tassista" id="tassista" hidden role="dialog" aria-modal="true" aria-label="Indirizzo da mostrare al tassista">
+    <div class="tassista-int">
+      <p class="tassista-cs">Prosím, odvezte mě na tuto adresu:</p>
+      <p class="tassista-nome" id="tassista-nome"></p>
+      <p class="tassista-ind" id="tassista-ind"></p>
+      <p class="tassista-it">Per favore, mi porti a questo indirizzo.</p>
+      <button type="button" class="pulsante" id="tassista-chiudi">Chiudi</button>
+    </div>
+  </div>
 
   <div class="zoom" id="zoom" hidden>
     <div class="zoom-barra">

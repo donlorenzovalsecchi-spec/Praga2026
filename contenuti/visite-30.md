@@ -2,6 +2,20 @@
 
 <p class="suggerimento">Tocca un numero sulla mappa per leggere la scheda di quel luogo.</p>
 
+<div class="sfida" data-id="sfida-30">
+
+- Carlo IV e Albrecht Dürer nel Palas del castello {1}
+- Il Pozzo profondo nel cortile del castello {1}
+- La grande lepre di bronzo nella piazza della casa di Dürer {2}
+- Peter Vischer con il grembiule tra le figure della tomba di san Sebaldo {3}
+- L'anello dorato della Bella Fontana, e poi quello nero {4}
+- I sette principi elettori sull'orologio della Frauenkirche {4}
+- Il «Saluto dell'angelo» sospeso sopra il coro di San Lorenzo {5}
+- Adam Kraft inginocchiato alla base del tabernacolo {5}
+- Il castello visto dall'alto della ruota panoramica {6}
+
+</div>
+
 Norimberga è stata una delle città più importanti del Sacro Romano Impero, e un filo la lega a Praga: Carlo IV.
 
 ### La città
