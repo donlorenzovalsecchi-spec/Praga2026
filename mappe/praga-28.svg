@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 100 1131.4 736.6" class="mappa-svg">
+<rect x="30" y="100" width="1131.4" height="736.6" fill="#f6f3ec"/>
+<polygon points="667.7,500.3 780.8,484.3 796.2,580.4 667.7,604.4" fill="#e9e1d1" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="456.8,356.2 456.8,284.1 549.4,284.1 549.4,348.2" fill="#dde8cc" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polyline points="276.8,1621.2 225.4,1220.9 158.6,1020.7 174.0,820.6 225.4,644.4 266.6,484.3 292.3,364.2 318.0,244.1 415.7,140.0 570.0,76.0 801.4,44.0 1264.2,19.9" fill="none" stroke="#8fb8d6" stroke-width="154.2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="276.8,1621.2 225.4,1220.9 158.6,1020.7 174.0,820.6 225.4,644.4 266.6,484.3 292.3,364.2 318.0,244.1 415.7,140.0 570.0,76.0 801.4,44.0 1264.2,19.9" fill="none" stroke="#bcd7ea" stroke-width="151.2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="71.1,636.4 333.4,624.4" fill="none" stroke="#7a6a55" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="71.1,636.4 333.4,624.4" fill="none" stroke="#d8c8ae" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<text x="240.8" y="468.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#4f7fa6" font-weight="normal" font-style="italic" text-anchor="middle" letter-spacing="0" transform="rotate(-78 240.8 468.3)">Moldava (Vltava)</text>
+<text x="647.1" y="676.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#8a8478" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="1">STARÉ MĚSTO · Città Vecchia</text>
+<text x="811.7" y="236.1" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#8a8478" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="1">JOSEFOV · Quartiere ebraico</text>
+<text x="1017.4" y="804.6" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#8a8478" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="1">NOVÉ MĚSTO</text>
+<text x="102.0" y="460.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#8a8478" font-weight="normal" font-style="normal" text-anchor="middle" letter-spacing="1">MALÁ STRANA</text>
+<text x="194.6" y="676.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#5c4c38" font-weight="bold" font-style="normal" text-anchor="middle" letter-spacing="0">Ponte Carlo</text>
+<polyline points="852.8,756.5 935.1,684.5 996.8,620.4 1037.9,580.4 996.8,588.4 965.9,596.4 904.2,572.4 842.5,556.4 791.1,540.4 729.4,524.3 693.4,564.4 642.0,604.4 580.3,628.4 534.0,652.4 482.5,628.4 431.1,652.4 369.4,636.4 328.3,628.4 184.3,620.4" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="852.8,756.5 935.1,684.5 996.8,620.4 1037.9,580.4 996.8,588.4 965.9,596.4 904.2,572.4 842.5,556.4 791.1,540.4 729.4,524.3 693.4,564.4 642.0,604.4 580.3,628.4 534.0,652.4 482.5,628.4 431.1,652.4 369.4,636.4 328.3,628.4 184.3,620.4" fill="none" stroke="#b3261e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="719.1,316.2 698.5,356.2 657.4,404.2 616.2,436.3 595.7,396.2 575.1,372.2 518.5,364.2 467.1,356.2 492.8,324.2 513.4,300.2 482.5,276.1 544.3,284.1 575.1,340.2 580.3,388.2" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<polyline points="719.1,316.2 698.5,356.2 657.4,404.2 616.2,436.3 595.7,396.2 575.1,372.2 518.5,364.2 467.1,356.2 492.8,324.2 513.4,300.2 482.5,276.1 544.3,284.1 575.1,340.2 580.3,388.2" fill="none" stroke="#1f5fa8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+<g class="stop" data-stop="nepomuceno" tabindex="0" role="button" aria-label="Statua di san Giovanni Nepomuceno"><circle cx="168.8" cy="610.8" r="22" fill="transparent"/>
+<polygon points="168.8,598.8 165.7,606.4 157.4,607.1 163.7,612.5 161.8,620.5 168.8,616.2 175.9,620.5 174.0,612.5 180.3,607.1 172.0,606.4" fill="#c9a227" stroke="#6b5410" stroke-width="1"/>
+</g>
+<g class="stop" data-stop="1" tabindex="0" role="button" aria-label="Tappa 1"><circle cx="873.4" cy="740.5" r="24" fill="transparent"/>
+<circle cx="873.4" cy="740.5" r="14" fill="#b3261e" stroke="#ffffff" stroke-width="2.5"/>
+<text x="873.4" y="745.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+</g>
+<g class="stop" data-stop="2" tabindex="0" role="button" aria-label="Tappa 2"><circle cx="1043.1" cy="572.4" r="24" fill="transparent"/>
+<circle cx="1043.1" cy="572.4" r="14" fill="#b3261e" stroke="#ffffff" stroke-width="2.5"/>
+<text x="1043.1" y="576.9" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+</g>
+<g class="stop" data-stop="3" tabindex="0" role="button" aria-label="Tappa 3"><circle cx="1084.2" cy="524.3" r="24" fill="transparent"/>
+<circle cx="1084.2" cy="524.3" r="14" fill="#b3261e" stroke="#ffffff" stroke-width="2.5"/>
+<text x="1084.2" y="528.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+</g>
+<g class="stop" data-stop="4" tabindex="0" role="button" aria-label="Tappa 4"><circle cx="883.7" cy="564.4" r="24" fill="transparent"/>
+<circle cx="883.7" cy="564.4" r="14" fill="#b3261e" stroke="#ffffff" stroke-width="2.5"/>
+<text x="883.7" y="568.9" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+</g>
+<g class="stop" data-stop="5" tabindex="0" role="button" aria-label="Tappa 5"><circle cx="965.9" cy="612.4" r="24" fill="transparent"/>
+<circle cx="965.9" cy="612.4" r="14" fill="#b3261e" stroke="#ffffff" stroke-width="2.5"/>
+<text x="965.9" y="616.9" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+</g>
+<g class="stop" data-stop="6" tabindex="0" role="button" aria-label="Tappa 6"><circle cx="796.2" cy="532.3" r="24" fill="transparent"/>
+<circle cx="796.2" cy="532.3" r="14" fill="#b3261e" stroke="#ffffff" stroke-width="2.5"/>
+<text x="796.2" y="536.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+</g>
+<g class="stop" data-stop="7" tabindex="0" role="button" aria-label="Tappa 7"><circle cx="719.1" cy="516.3" r="24" fill="transparent"/>
+<circle cx="719.1" cy="516.3" r="14" fill="#b3261e" stroke="#ffffff" stroke-width="2.5"/>
+<text x="719.1" y="520.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">7</text>
+</g>
+<g class="stop" data-stop="8" tabindex="0" role="button" aria-label="Tappa 8"><circle cx="678.0" cy="580.4" r="24" fill="transparent"/>
+<circle cx="678.0" cy="580.4" r="14" fill="#b3261e" stroke="#ffffff" stroke-width="2.5"/>
+<text x="678.0" y="584.9" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">8</text>
+</g>
+<g class="stop" data-stop="9" tabindex="0" role="button" aria-label="Tappa 9"><circle cx="544.3" cy="652.4" r="24" fill="transparent"/>
+<circle cx="544.3" cy="652.4" r="14" fill="#b3261e" stroke="#ffffff" stroke-width="2.5"/>
+<text x="544.3" y="656.9" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">9</text>
+</g>
+<g class="stop" data-stop="10" tabindex="0" role="button" aria-label="Tappa 10"><circle cx="451.7" cy="596.4" r="24" fill="transparent"/>
+<circle cx="451.7" cy="596.4" r="14" fill="#b3261e" stroke="#ffffff" stroke-width="2.5"/>
+<text x="451.7" y="600.9" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">10</text>
+</g>
+<g class="stop" data-stop="11" tabindex="0" role="button" aria-label="Tappa 11"><circle cx="256.3" cy="628.4" r="24" fill="transparent"/>
+<circle cx="256.3" cy="628.4" r="14" fill="#b3261e" stroke="#ffffff" stroke-width="2.5"/>
+<text x="256.3" y="632.9" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">11</text>
+</g>
+<g class="stop" data-stop="12" tabindex="0" role="button" aria-label="Tappa 12"><circle cx="719.1" cy="316.2" r="24" fill="transparent"/>
+<circle cx="719.1" cy="316.2" r="14" fill="#1f5fa8" stroke="#ffffff" stroke-width="2.5"/>
+<text x="719.1" y="320.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">12</text>
+</g>
+<g class="stop" data-stop="13" tabindex="0" role="button" aria-label="Tappa 13"><circle cx="616.2" cy="436.3" r="24" fill="transparent"/>
+<circle cx="616.2" cy="436.3" r="14" fill="#1f5fa8" stroke="#ffffff" stroke-width="2.5"/>
+<text x="616.2" y="440.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">13</text>
+</g>
+<g class="stop" data-stop="14" tabindex="0" role="button" aria-label="Tappa 14"><circle cx="462.0" cy="356.2" r="24" fill="transparent"/>
+<circle cx="462.0" cy="356.2" r="14" fill="#1f5fa8" stroke="#ffffff" stroke-width="2.5"/>
+<text x="462.0" y="360.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">14</text>
+</g>
+<g class="stop" data-stop="15" tabindex="0" role="button" aria-label="Tappa 15"><circle cx="503.1" cy="324.2" r="24" fill="transparent"/>
+<circle cx="503.1" cy="324.2" r="14" fill="#1f5fa8" stroke="#ffffff" stroke-width="2.5"/>
+<text x="503.1" y="328.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">15</text>
+</g>
+<g class="stop" data-stop="16" tabindex="0" role="button" aria-label="Tappa 16"><circle cx="523.7" cy="300.2" r="24" fill="transparent"/>
+<circle cx="523.7" cy="300.2" r="14" fill="#1f5fa8" stroke="#ffffff" stroke-width="2.5"/>
+<text x="523.7" y="304.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">16</text>
+</g>
+<g class="stop" data-stop="17" tabindex="0" role="button" aria-label="Tappa 17"><circle cx="477.4" cy="268.1" r="24" fill="transparent"/>
+<circle cx="477.4" cy="268.1" r="14" fill="#1f5fa8" stroke="#ffffff" stroke-width="2.5"/>
+<text x="477.4" y="272.6" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">17</text>
+</g>
+<g class="stop" data-stop="18" tabindex="0" role="button" aria-label="Tappa 18"><circle cx="580.3" cy="340.2" r="24" fill="transparent"/>
+<circle cx="580.3" cy="340.2" r="14" fill="#1f5fa8" stroke="#ffffff" stroke-width="2.5"/>
+<text x="580.3" y="344.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">18</text>
+</g>
+<g class="stop" data-stop="19" tabindex="0" role="button" aria-label="Tappa 19"><circle cx="585.4" cy="388.2" r="24" fill="transparent"/>
+<circle cx="585.4" cy="388.2" r="14" fill="#1f5fa8" stroke="#ffffff" stroke-width="2.5"/>
+<text x="585.4" y="392.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">19</text>
+</g>
+<polygon points="1129.3570743946548,112 1120.3570743946548,140 1129.3570743946548,134 1138.3570743946548,140" fill="#2b2b2b"/>
+<text x="1129.3570743946548" y="158" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#2b2b2b" text-anchor="middle">N</text>
+<rect x="42" y="792.5888000005589" width="204" height="34" rx="4" fill="#ffffff" opacity="0.85"/>
+<line x1="50" y1="814.5888000005589" x2="194.0" y2="814.5888000005589" stroke="#2b2b2b" stroke-width="3"/>
+<text x="202.0" y="818.5888000005589" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#2b2b2b">200 m</text>
+</svg>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Sul ponte – Praga 2026</title>
+  <meta name="description" content="Il libretto della vacanza invernale a Praga del Gruppo Giovani di Luino, 28–30 dicembre 2026.">
+  <meta name="theme-color" content="#13213f">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icone/favicon.png">
+  <link rel="apple-touch-icon" href="icone/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Sul ponte">
+  <link rel="preload" href="assets/fonts/unbounded-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+
+  <header class="testata">
+    <a class="marchio" href="#/programma" aria-label="Sul ponte, torna al programma">
+      <svg viewBox="0 0 40 24" aria-hidden="true"><path d="M1 8h38v15h-6v-4a7 7 0 0 0-14 0v4h-2v-4a7 7 0 0 0-14 0v4H1z"/></svg>
+      <span>Sul ponte</span>
+    </a>
+    <div class="azioni">
+      <button class="icona" id="btn-tema" type="button" aria-label="Cambia tema chiaro o scuro">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3a8.5 8.5 0 1 0 11.5 11.5z"/></svg>
+      </button>
+      <a class="bottone-appunti" href="#/appunti">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h11a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6zM6 3v18M9.5 8h6M9.5 12h6"/></svg>
+        <span>Appunti</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="contenuto" tabindex="-1">
+    <section class="vista" id="vista-programma" data-vista="programma" hidden></section>
+    <section class="vista" id="vista-visite" data-vista="visite" hidden></section>
+    <section class="vista" id="vista-riflettere" data-vista="riflettere" hidden></section>
+    <section class="vista" id="vista-appunti" data-vista="appunti" hidden></section>
+  </main>
+
+  <nav class="barra" aria-label="Sezioni">
+    <a href="#/programma" data-tab="programma">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9h20v11h-4v-3a4 4 0 0 0-8 0v3H6v-3a4 4 0 0 0-4-4"/><path d="M2 9V6M12 9V5M22 9V6"/></svg>
+      <span>Programma</span>
+    </a>
+    <a href="#/visite" data-tab="visite">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+      <span>Visite</span>
+    </a>
+    <a href="#/riflettere" data-tab="riflettere">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 4.6L18.8 8l-3.7 3.2 1.1 4.8L12 13.5 7.8 16l1.1-4.8L5.2 8l4.9-.4z"/><path d="M5 21h14"/></svg>
+      <span>Per riflettere</span>
+    </a>
+  </nav>
+
+  <div class="zoom" id="zoom" hidden>
+    <div class="zoom-barra">
+      <span id="zoom-titolo">Mappa</span>
+      <button type="button" class="testo" id="zoom-chiudi">Chiudi</button>
+    </div>
+    <div class="zoom-area" id="zoom-area"></div>
+  </div>
+
+  <div class="avviso" id="avviso" role="status" aria-live="polite"></div>
+
+  <script src="assets/marked.umd.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "Sul ponte – Praga 2026",
+  "short_name": "Sul ponte",
+  "description": "Il libretto della vacanza invernale a Praga e Norimberga del Gruppo Giovani di Luino.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#13213f",
+  "theme_color": "#13213f",
+  "icons": [
+    { "src": "icone/icona-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone/icona-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icone/icona-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
