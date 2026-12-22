@@ -226,7 +226,7 @@ details.fonti .testo-lettura { font-size: .92rem; margin-top: 1rem; }
 .installa .riga { display: flex; gap: .5rem; flex-wrap: wrap; }
 
 /* ---------- mappe ---------- */
-.mappa { scroll-margin-top: calc(var(--testata-h) + env(safe-area-inset-top) + 5.6rem); position: relative; margin: .4rem 0 0; border-radius: 18px; overflow: hidden; border: 1px solid var(--linea); background: #f6f3ec; }
+.mappa { scroll-margin-top: .7rem; position: relative; margin: .4rem 0 0; border-radius: 18px; overflow: hidden; border: 1px solid var(--linea); background: #f6f3ec; }
 .mappa svg { display: block; width: 100%; height: auto; }
 .mappa .stop { cursor: pointer; }
 .mappa .stop:hover circle:nth-of-type(2), .mappa .stop:focus-visible circle:nth-of-type(2) { stroke: var(--oro); stroke-width: 4; }
