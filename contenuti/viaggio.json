@@ -192,5 +192,23 @@
         }
       ]
     }
-  ]
+  ],
+  "messaggio": {
+    "it": "Salve, faccio parte di un gruppo parrocchiale proveniente dall'Italia. Il responsabile del mio gruppo è don Lorenzo Valsecchi, il suo numero è: +39 333 651 4096",
+    "traduzioni": [
+      {
+        "lingua": "In ceco",
+        "etichetta": "Česky",
+        "codice": "cs",
+        "testo": "Dobrý den, patřím do farní skupiny z Itálie. Vedoucím mé skupiny je kněz Lorenzo Valsecchi. Jeho telefonní číslo je:"
+      },
+      {
+        "lingua": "In tedesco",
+        "etichetta": "Deutsch",
+        "codice": "de",
+        "testo": "Guten Tag, ich gehöre zu einer Pfarrgruppe aus Italien. Der Leiter meiner Gruppe ist der Priester Lorenzo Valsecchi. Seine Telefonnummer ist:"
+      }
+    ],
+    "telefono": "+39 333 651 4096"
+  }
 }

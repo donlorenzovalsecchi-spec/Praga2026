@@ -238,7 +238,11 @@
         <p class="sotto"><b>Vacanza invernale a Praga e Norimberga</b><br>28–30 dicembre 2026, Gruppo Giovani della CP Madonna del Carmine, Luino</p>
         ${ponteSvg(oggi)}
         <p class="stato">${st.html}</p>
-        <div class="scorciatoie">${pulsanti}<a class="pulsante secondario" href="#/viaggio/perso">Se mi perdo</a></div>
+        <div class="scorciatoie">${pulsanti}</div>
+        <a class="aiuto" href="#/viaggio/perso">
+          <span class="aiuto-icona" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.6"/><path d="M5.6 5.6l3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9"/></svg></span>
+          <span><b>Se mi perdo</b><small>Cosa fare, l'indirizzo dell'ostello e i numeri utili</small></span>
+        </a>
       </div></div>
       <div class="colonna" id="programma-corpo"><p class="caricamento">Carico il programma…</p></div>`;
     $$(".arco", vista).forEach((a) => {
@@ -775,7 +779,9 @@
           <li><b>Fermati e resta dove sei.</b> Ci si ritrova più facilmente se almeno uno sta fermo.</li>
           <li><b>Chiama il don.</b><a class="pulsante" href="${tel(don.telefono)}">Chiama ${esc(don.nome)}</a></li>
           <li><b>Se devi tornare all'ostello,</b> prendi un taxi e mostra l'indirizzo all'autista.<button type="button" class="pulsante contorno" data-azione="tassista">Mostra al tassista</button></li>
-          <li><b>In caso di emergenza</b> chiama il <a href="tel:112">112</a>: vale in Repubblica Ceca e in Germania.</li>
+          <li><b>In caso di emergenza</b> chiama il <a href="tel:112">112</a>: vale in Repubblica Ceca e in Germania.
+            Se qualcuno ti aiuta, mostragli questo messaggio con il numero del don:
+            <span class="messaggio-lingue">${dati.messaggio.traduzioni.map((m, i) => `<button type="button" class="pulsante contorno" data-messaggio="${i}">${esc(m.lingua)}</button>`).join("")}</span></li>
         </ol>
         <div class="indirizzo">
           <b>${esc(a.nome)}</b><span>${esc(a.indirizzo)}</span><span>${esc(a.citta)}</span>
@@ -810,12 +816,19 @@
       const sintesi = () => parla(v.testo, gr.codice, gr.lingua, b);
       if (v.audio) suona(v.audio, b, sintesi); else sintesi();
     }));
-    $('[data-azione="tassista"]', vista).addEventListener("click", () => {
-      $("#tassista-nome").textContent = a.nome;
-      $("#tassista-ind").innerHTML = `${esc(a.indirizzo)}<br>${esc(a.citta)}`;
-      $("#tassista").hidden = false; document.body.style.overflow = "hidden";
-      $("#tassista-chiudi").focus();
-    });
+    $('[data-azione="tassista"]', vista).addEventListener("click", () => mostraCartello(`
+      <p class="cartello-sopra" lang="cs">Prosím, odvezte mě na tuto adresu:</p>
+      <p class="cartello-nome">${esc(a.nome)}</p>
+      <p class="cartello-ind">${esc(a.indirizzo)}<br>${esc(a.citta)}</p>
+      <p class="cartello-it">Per favore, mi porti a questo indirizzo.</p>`));
+    $$("[data-messaggio]", vista).forEach((b) => b.addEventListener("click", () => {
+      const m = dati.messaggio, tr = m.traduzioni[+b.dataset.messaggio];
+      mostraCartello(`
+        <p class="cartello-lingua">${esc(tr.etichetta)}</p>
+        <p class="cartello-testo" lang="${esc(tr.codice)}">${esc(tr.testo)}</p>
+        <a class="cartello-tel" href="${tel(m.telefono)}">${esc(m.telefono)}</a>
+        <p class="cartello-it">${esc(m.it)}</p>`);
+    }));
 
     const czk = $("#czk", vista), eur = $("#eur", vista), tasso = $("#tasso", vista);
     const tassoBase = dati.cambio.corone_per_euro;
@@ -829,9 +842,14 @@
     $$(".cambio-rapidi button", vista).forEach((b) => b.addEventListener("click", () => { czk.value = b.dataset.czk; daCorone(); }));
     $('[data-azione="tasso-originale"]', vista).addEventListener("click", () => { memoria.del(CHIAVE_CAMBIO); tasso.value = formato(tassoBase, 3); daCorone(); });
   }
-  function chiudiTassista() { $("#tassista").hidden = true; document.body.style.overflow = ""; }
-  $("#tassista-chiudi").addEventListener("click", chiudiTassista);
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#tassista").hidden) chiudiTassista(); });
+  function mostraCartello(html) {
+    $("#cartello-int").innerHTML = html + '<button type="button" class="pulsante" id="cartello-chiudi">Chiudi</button>';
+    $("#cartello").hidden = false; document.body.style.overflow = "hidden";
+    $("#cartello-chiudi").addEventListener("click", chiudiCartello);
+    $("#cartello-chiudi").focus();
+  }
+  function chiudiCartello() { $("#cartello").hidden = true; document.body.style.overflow = ""; }
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#cartello").hidden) chiudiCartello(); });
 
   /* ---------------- il mio diario del viaggio ---------------- */
   const CHIAVE_NOME = "sulponte.nome";
