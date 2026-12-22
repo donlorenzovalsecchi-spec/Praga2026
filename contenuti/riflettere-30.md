@@ -56,12 +56,6 @@ Paolo, apostolo di Gesù Cristo per volontà di Dio, e il fratello Timòteo, all
 
 In quel tempo. Una donna dalla folla alzò la voce e disse al Signore Gesù: «Beato il grembo che ti ha portato e il seno che ti ha allattato!». Ma egli disse: «Beati piuttosto coloro che ascoltano la parola di Dio e la osservano!».
 
-### Per collegare la Messa alla giornata
-
-- Michea promette di radunare i dispersi e chi è stato trattato duramente: il gruppo si rimette in viaggio verso casa.
-- Paolo benedice il Dio di ogni consolazione, che consola noi perché possiamo consolare gli altri.
-- Nel Vangelo Gesù chiama beati quelli che ascoltano la parola di Dio e la osservano. Il verbo greco usato da Luca vuol dire anche «custodire»: riprende lo Shemà del Quartiere ebraico e Maria che custodisce nel cuore, al Ponte Carlo.
-
 <div class="campo" data-id="messa-30" data-label="Una parola della Messa che mi porto via"></div>
 
 ## Sera sul pullman: custodire {.sera}
@@ -95,18 +89,6 @@ Fu beatificato nel 1721 e canonizzato nel 1729. La sua festa è il 16 maggio. È
 **Dal Vangelo secondo Matteo (10,30-31)**
 
 > Perfino i capelli del vostro capo sono tutti contati. Non abbiate dunque paura: voi valete più di molti passeri!
-
-### Per riflettere
-
-**Un mondo dove tutto si inoltra.** Oggi tutto si dice, si inoltra, si condivide: uno screenshot, un vocale, una storia che dura ventiquattro ore. Basta un attimo per far girare un segreto, una foto, una frase detta in confidenza. Giovanni Nepomuceno ci ricorda che alcune cose si custodiscono: una confidenza, il segreto di un amico, il buon nome di chi non è presente. Il suo silenzio non è vuoto, è fedeltà. Ha taciuto non perché non avesse niente da dire, ma perché qualcuno si era fidato di lui.
-
-**Una guardia alla bocca.** Il Salmo chiede: «Poni, Signore, una guardia alla mia bocca». Le parole possono costruire o distruggere: la Lettera di Giacomo dice che la lingua è piccola, ma può incendiare una foresta. Spesso facciamo male agli altri non con i gesti, ma con quello che diciamo di loro quando non ci sono, o con quello che scriviamo in un gruppo. Custodire il buon nome di qualcuno è una forma concreta di carità, e a volte chiede coraggio: cambiare discorso, non inoltrare, prendere le difese di chi è assente.
-
-**Un segreto che libera.** Nella Chiesa il segreto della confessione è inviolabile: il prete non può rivelare nulla, a nessuno, mai. Secondo la tradizione Giovanni Nepomuceno è morto proprio per questo. Per questo possiamo dire tutto di noi a Dio senza paura: quello che diciamo nella confessione non diventerà mai un'arma contro di noi. È un luogo sicuro, dove possiamo essere sinceri fino in fondo e uscire più leggeri.
-
-**Maria custodiva.** Nell'Ottava di Natale il Vangelo ci mostra Maria che «custodiva tutte queste cose, meditandole nel suo cuore». Maria non capiva tutto: i pastori, gli angeli, la mangiatoia, la fuga in Egitto. Non ha buttato via niente e non ha preteso di spiegare subito tutto: ha conservato, e ha lasciato che le cose maturassero. Custodire non vuol dire chiudere, ma fare spazio. Anche questo viaggio ci lascia molte cose da custodire: un luogo, una parola, una domanda, un volto. Non tutto va raccontato o postato subito; alcune cose hanno bisogno di restare nel cuore per diventare nostre. Oggi, nel Vangelo della Messa, Gesù ha chiamato beati quelli che ascoltano la parola di Dio e la osservano: nel greco di Luca è lo stesso verbo che vuol dire «custodire».
-
-**Custoditi, per custodire.** Gesù dice che perfino i capelli del nostro capo sono contati: Dio custodisce ciascuno con un'attenzione che arriva ai dettagli. Prima di custodire gli altri, possiamo lasciarci custodire. In questi giorni lo abbiamo visto in tanti modi: i nomi della Sinagoga Pinkas, la nonna di Venceslao, il silenzio di Giovanni, il Bambino di Praga; e a Norimberga, davanti alla Frauenkirche costruita sulle rovine della sinagoga, abbiamo capito che anche la memoria ha bisogno di custodi. Adesso, tornando a casa, tocca a noi: custodire le confidenze degli amici, le persone che ci sono affidate, la fede ricevuta. Come il ponte, che da più di sei secoli tiene unite due rive.
 
 ### Da custodire
 

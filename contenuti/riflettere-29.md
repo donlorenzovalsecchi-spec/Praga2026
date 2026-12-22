@@ -56,13 +56,6 @@ Paolo, chiamato a essere apostolo di Cristo Gesù per volontà di Dio, e il frat
 
 In quel tempo. Morto Erode, ecco, un angelo del Signore apparve in sogno a Giuseppe in Egitto e gli disse: «Àlzati, prendi con te il bambino e sua madre e va’ nella terra d’Israele; sono morti infatti quelli che cercavano di uccidere il bambino». Egli si alzò, prese il bambino e sua madre ed entrò nella terra d’Israele. Ma, quando venne a sapere che nella Giudea regnava Archelao al posto di suo padre Erode, ebbe paura di andarvi. Avvertito poi in sogno, si ritirò nella regione della Galilea e andò ad abitare in una città chiamata Nàzaret, perché si compisse ciò che era stato detto per mezzo dei profeti: «Sarà chiamato Nazareno».
 
-### Per collegare la Messa alla giornata
-
-- Tommaso Becket, arcivescovo di Canterbury, fu ucciso nella sua cattedrale nel 1170 dai cavalieri del re Enrico II per aver difeso la libertà della Chiesa. È una storia molto vicina a quella di Giovanni Nepomuceno e del re Venceslao IV.
-- Michea annuncia popoli che trasformano le spade in aratri: un buon commento a una città segnata da defenestrazioni, esecuzioni e guerre, come raccontano la defenestrazione del Castello e le 27 croci viste ieri in Piazza della Città Vecchia.
-- Paolo chiede ai Corinzi di non dividersi e di essere unanimi: un invito per il gruppo a metà del viaggio.
-- Nel Vangelo Giuseppe riporta il bambino e Maria a Nazaret: il cammino della Santa Famiglia accompagna il nostro.
-
 ### Al Bambino di Praga
 
 > Gesù Bambino, ti sei fatto piccolo per non fare paura a nessuno. Benedici le nostre famiglie, i ragazzi dei nostri oratori e chi si sente povero e solo in questi giorni di festa. Insegnaci a stare davanti a te con la semplicità dei piccoli. Amen.
@@ -95,16 +88,6 @@ Ieri pomeriggio abbiamo letto i nomi sui muri della Sinagoga Pinkas; stamattina 
 
 > Non temere, perché io ti ho riscattato, ti ho chiamato per nome: tu mi appartieni.
 
-#### Per riflettere
-
-**Ascolta, Israele.** Lo Shemà è la preghiera che gli ebrei recitano al mattino e alla sera. Gesù l'ha imparata da bambino a Nazaret e, quando gli chiesero quale fosse il comandamento più grande, rispose proprio con queste parole. Gesù, Maria, Giuseppe e gli Apostoli erano ebrei, e nelle sinagoghe che abbiamo visitato si pregano gli stessi Salmi che preghiamo noi a Lodi e a Compieta. Per questo Giovanni Paolo II, nella sinagoga di Roma, nel 1986, chiamò gli ebrei «i nostri fratelli prediletti» e, in un certo modo, «i nostri fratelli maggiori». Entrare nel Quartiere ebraico non è visitare una religione lontana: è tornare nella casa in cui è cresciuta la nostra fede.
-
-**Ottantamila nomi.** Nella Sinagoga Pinkas non ci sono fotografie né oggetti: solo nomi scritti a mano, uno dopo l'altro, con le date di nascita e di morte. Il nazismo voleva che quelle persone sparissero due volte: prima uccise, poi dimenticate, ridotte a numeri. La memoria le riporta alla luce una per una. Isaia lo promette a nome di Dio: «darò loro un nome eterno che non sarà mai cancellato». Davanti a Dio nessuno è una statistica. Ciascuno di noi è stato chiamato per nome fin dal Battesimo: «Ti ho chiamato per nome: tu mi appartieni».
-
-**I disegni dei bambini.** Al piano di sopra abbiamo visto i disegni dei bambini di Terezín: case, prati, farfalle, treni. Quei bambini sapevano disegnare la speranza in un luogo dove non ce n'era. Ieri la Chiesa ricordava i Santi Innocenti e il pianto di Rachele, che non vuole essere consolata: il dolore degli innocenti attraversa la storia, da Betlemme a Terezín fino alle guerre di oggi. Non abbiamo spiegazioni facili. Possiamo però fare due cose: non dimenticare, e non restare indifferenti quando succede ancora.
-
-**Il pregiudizio nelle cose belle.** Sull'Orologio abbiamo visto la statua dell'Avaro, che in origine era la caricatura di un ebreo. Il pregiudizio spesso non grida: si nasconde nelle battute, nei luoghi comuni, perfino nelle opere d'arte che ammiriamo. Ricordare vuol dire anche accorgerci di come parliamo degli altri, e avere il coraggio di non ridere a una battuta che umilia qualcuno.
-
 #### Sant'Agnese e lo specchio
 
 Sant'Agnese di Boemia, figlia del re, fondò a Praga il primo monastero di Clarisse a nord delle Alpi e per oltre vent'anni scrisse a santa Chiara d'Assisi, che non incontrò mai.
@@ -112,8 +95,6 @@ Sant'Agnese di Boemia, figlia del re, fondò a Praga il primo monastero di Clari
 **Dalla terza lettera di santa Chiara ad Agnese** (traduzione libera dal latino)
 
 > Poni la tua mente nello specchio dell’eternità, poni la tua anima nello splendore della gloria, poni il tuo cuore nella figura della sostanza divina, e trasformati tutta, contemplando, nell’immagine della sua divinità.
-
-Agnese era una principessa: aveva davanti la vita di corte, un matrimonio importante, il potere. Scelse invece di spendere la sua dote per un ospedale per i poveri e di vivere povera con le sorelle di Chiara. Non ha rinunciato a qualcosa per tristezza: ha trovato qualcosa di più grande. Sull'Orologio la Vanità si guarda allo specchio e vede solo sé stessa. Chiara propone ad Agnese un altro specchio: Cristo, in cui scoprire chi siamo davvero. Oggi i nostri specchi sono soprattutto gli schermi, con i like, le visualizzazioni e i commenti. Lo specchio di Chiara restituisce un'immagine diversa: quella di una persona amata prima ancora di aver fatto qualcosa.
 
 ### Il Castello: servire
 
@@ -136,20 +117,6 @@ Un canto natalizio inglese, *Good King Wenceslas*, racconta che il giorno di San
 > San Venceslao, duca della terra boema, nostro principe, prega per noi Dio, lo Spirito Santo. Cristo, pietà.
 >
 > Tu sei l’erede della terra boema: ricordati della tua gente, non lasciar perire noi e chi verrà dopo di noi, san Venceslao. Cristo, pietà.
-
-#### Per riflettere
-
-**Due modi di stare in alto.** Il Castello è il luogo del potere: re, imperatori, presidenti, corone chiuse con sette chiavi, una finestra da cui nel 1618 furono gettati gli avversari. Qui il potere si è mostrato spesso per quello che può diventare: un modo per stare sopra gli altri. Venceslao lo ha vissuto diversamente. Era duca, ma cercava la pace con i vicini e si prendeva cura dei poveri e dei prigionieri. La leggenda del re che esce nella neve per portare legna a un povero dice bene chi era: uno che usava il suo potere per andare verso gli ultimi. È quello che Gesù chiede ai discepoli: «chi vuole diventare grande tra voi sarà vostro servitore».
-
-**Una fede consegnata da una nonna.** Dietro Venceslao c'è Ludmilla, sua nonna: è stata lei a raccontargli il Vangelo e a insegnargli a pregare. San Paolo, scrivendo a Timòteo, ricorda la fede che ebbero prima di lui la nonna Lòide e la madre Eunìce. La fede quasi mai arriva da un libro o da una lezione: arriva da una persona, da qualcuno che ce l'ha fatta vedere vissuta. A Praga è successo così a un popolo intero, passando per una nonna e un nipote. Anche la nostra fede ha dei volti: genitori, nonni, catechisti, educatori, preti, amici. Stasera è il momento di ricordarli e di ringraziare.
-
-**Fedeli fino in fondo.** Ludmilla fu uccisa a causa della fede; Venceslao dal fratello, sulla porta della chiesa, mentre andava a Messa. Da secoli il popolo ceco canta il Corale e chiede a Venceslao di non lasciarlo perire, anche nei momenti più bui della sua storia. Oggi la Chiesa ricorda anche san Tommaso Becket, ucciso nella sua cattedrale per non aver piegato la Chiesa alla volontà del re. Servire, a volte, costa. Ma è l'unico potere che non fa paura, come il Bambino che abbiamo incontrato oggi pomeriggio: un Dio che si fa piccolo per non schiacciare nessuno.
-
-### Ricordare e servire
-
-In questi due giorni abbiamo incontrato due modi di custodire la fede. Nel Quartiere ebraico un popolo ha conservato per secoli la preghiera e la memoria, anche quando qualcuno voleva cancellarne perfino i nomi. Al Castello una nonna ha consegnato il Vangelo al nipote, e il nipote ha vissuto il potere come servizio.
-
-Ricordare non è guardare indietro con nostalgia: è riconoscere da chi abbiamo ricevuto, per diventare a nostra volta capaci di dare. Chi dimentica da dove viene diventa facilmente arrogante; chi ricorda sa di avere ricevuto molto, e la gratitudine diventa servizio. Nella Messa lo facciamo ogni volta: Gesù ha detto «fate questo in memoria di me», e la sua memoria è un pane spezzato per gli altri. Ricordarlo davvero significa diventare, un po', pane per chi ci sta accanto.
 
 ### Da custodire
 
