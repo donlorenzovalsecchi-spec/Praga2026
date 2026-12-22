@@ -91,7 +91,7 @@
   const cacheTesti = new Map();
   function scarica(url) {
     if (!cacheTesti.has(url)) {
-      cacheTesti.set(url, fetch(url).then((r) => { if (!r.ok) throw new Error(url); return r.text(); })
+      cacheTesti.set(url, fetch(url, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(url); return r.text(); })
         .catch((e) => { cacheTesti.delete(url); throw e; }));
     }
     return cacheTesti.get(url);
@@ -575,6 +575,15 @@
 
   /* ---------------- funzionamento offline ---------------- */
   if ("serviceWorker" in navigator && location.protocol === "https:") {
-    window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+    const giaControllata = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!giaControllata) return;
+      const el = $("#avviso");
+      el.innerHTML = 'App aggiornata. <button type="button" class="pulsante" style="margin-left:.6rem;padding:.4rem .7rem">Ricarica</button>';
+      el.classList.add("visibile"); el.style.pointerEvents = "auto";
+      clearTimeout(timerAvviso);
+      el.querySelector("button").addEventListener("click", () => location.reload());
+    });
+    window.addEventListener("load", () => navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(() => {}));
   }
 })();

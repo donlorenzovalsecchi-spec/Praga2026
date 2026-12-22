@@ -1,5 +1,5 @@
 /* Sul ponte – service worker: tiene l'app disponibile anche senza rete */
-const VERSIONE = "sulponte-v5";
+const VERSIONE = "sulponte-v6";
 const FILE = [
   "./",
   "index.html",
@@ -35,8 +35,15 @@ const FILE = [
   "icone/icona-maskable-512.png"
 ];
 
+// I testi (Markdown) e la pagina si chiedono prima alla rete, così le modifiche
+// arrivano subito; senza rete, o se la rete è troppo lenta, si usa la copia salvata.
+const PRIMA_LA_RETE = (url) => url.pathname.endsWith(".md") || url.pathname.endsWith("/") || url.pathname.endsWith(".html");
+const ATTESA_MAX = 3500;
+
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(VERSIONE).then((c) => c.addAll(FILE)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSIONE)
+    .then((c) => c.addAll(FILE.map((f) => new Request(f, { cache: "no-cache" }))))
+    .then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (e) => {
@@ -45,18 +52,23 @@ self.addEventListener("activate", (e) => {
     .then(() => self.clients.claim()));
 });
 
-// Risponde subito con la copia salvata e intanto la aggiorna dalla rete,
-// così le modifiche ai contenuti arrivano alla successiva apertura dell'app.
 self.addEventListener("fetch", (e) => {
   const req = e.request;
-  if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
+  const url = new URL(req.url);
+  if (req.method !== "GET" || url.origin !== location.origin) return;
+  const chiave = req.mode === "navigate" ? "index.html" : url.pathname.slice(self.registration.scope.length - location.origin.length) || "index.html";
   e.respondWith(caches.open(VERSIONE).then(async (cache) => {
-    const chiave = req.mode === "navigate" ? "index.html" : req;
-    const salvata = await cache.match(chiave, { ignoreSearch: true });
-    const rete = fetch(req).then((r) => {
+    const salvata = await cache.match(chiave, { ignoreSearch: true }) || await cache.match(req, { ignoreSearch: true });
+    const rete = fetch(req.url.split("?")[0], { cache: "no-cache" }).then((r) => {
       if (r && r.ok) cache.put(chiave, r.clone());
       return r;
-    }).catch(() => salvata);
+    });
+    if (PRIMA_LA_RETE(url) || req.mode === "navigate") {
+      const limite = new Promise((ok) => setTimeout(() => ok(null), ATTESA_MAX));
+      const prima = await Promise.race([rete.catch(() => null), limite]);
+      return prima || salvata || rete;
+    }
+    rete.catch(() => {});
     return salvata || rete;
   }));
 });
