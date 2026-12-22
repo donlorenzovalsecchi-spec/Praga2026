@@ -38,7 +38,7 @@ Praga vive di ponti. Uniscono il Castello e la Città Vecchia, il quartiere cris
 
 ## Giovedì 31 dicembre {#g31}
 
-**Mattina.** Arrivo a Luino: orario da definire.
+**Mattina.** Arrivo a Luino alle 6.00.
 
 ## Preghiera e Messe {#preghiera}
 

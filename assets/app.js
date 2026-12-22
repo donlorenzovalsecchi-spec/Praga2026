@@ -480,6 +480,7 @@
       btn.addEventListener("click", () => {
         const apri = corpo.hidden; imposta(apri);
         if (apri) $$("textarea", corpo).forEach((t) => { t.style.height = "auto"; t.style.height = t.scrollHeight + 3 + "px"; });
+        else if (sez.getBoundingClientRect().top < 0) sez.scrollIntoView({ block: "start" });
       });
       if (sez.id === aperto) imposta(true);
     });
@@ -564,7 +565,7 @@
         try { await navigator.clipboard.writeText(testo); avvisa("Appunti copiati"); } catch (err) { avvisa("Non riesco a copiare: usa «Scarica come testo»"); }
       } else if (az.dataset.azione === "cancella") {
         if (confirm("Vuoi cancellare tutti i tuoi appunti da questo telefono? Non si possono recuperare.")) {
-          appunti.cancellaTutto(); avvisa("Appunti cancellati"); vistaAppunti(vista);
+          window.scrollTo(0, 0); appunti.cancellaTutto(); avvisa("Appunti cancellati"); vistaAppunti(vista);
         }
       }
     };
