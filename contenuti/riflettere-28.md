@@ -1,6 +1,6 @@
 ## Mattino: le Lodi {.mattino}
 
-<div class="include" data-src="contenuti/lodi.md"></div>
+<div class="include" data-src="contenuti/lodi-28.md"></div>
 
 ## La Santa Messa {.messa}
 

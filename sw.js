@@ -1,5 +1,5 @@
 /* Sul ponte – service worker: tiene l'app disponibile anche senza rete */
-const VERSIONE = "sulponte-v2";
+const VERSIONE = "sulponte-v3";
 const FILE = [
   "./",
   "index.html",
@@ -15,7 +15,9 @@ const FILE = [
   "assets/fonts/unbounded-latin-wght-normal.woff2",
   "contenuti/compieta.md",
   "contenuti/fonti.md",
-  "contenuti/lodi.md",
+  "contenuti/lodi-28.md",
+  "contenuti/lodi-29.md",
+  "contenuti/lodi-30.md",
   "contenuti/programma.md",
   "contenuti/riflettere-28.md",
   "contenuti/riflettere-29.md",

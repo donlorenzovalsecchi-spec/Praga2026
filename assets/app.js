@@ -96,13 +96,15 @@
     }
     return cacheTesti.get(url);
   }
+  // asterisco e croce dei salmi: segni di pausa, in colore tenue
+  const conPause = (md) => md.replace(/ ?\\\*/g, '&nbsp;<span class="pausa">&#42;</span>').replace(/ ?†/g, '&nbsp;<span class="pausa">†</span>');
   async function componi(url) {
     const box = document.createElement("div");
     box.className = "testo-lettura";
-    box.innerHTML = marked.parse(await scarica(url));
+    box.innerHTML = marked.parse(conPause(await scarica(url)));
     for (const inc of $$(".include", box)) {
       const tmp = document.createElement("div");
-      tmp.innerHTML = marked.parse(await scarica(inc.dataset.src));
+      tmp.innerHTML = marked.parse(conPause(await scarica(inc.dataset.src)));
       inc.replaceWith(...tmp.childNodes);
     }
     for (const h of $$("h1, h2, h3, h4", box)) {

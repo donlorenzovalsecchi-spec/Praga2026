@@ -15,7 +15,8 @@ Tutti i testi sono nella cartella `contenuti/`, in Markdown, e si possono modifi
 | `programma.md` | Benvenuto, giorni dal 27 al 31, Messe, informazioni pratiche |
 | `visite-28.md`, `visite-29.md`, `visite-30.md` | Le visite guidate di ogni giornata |
 | `riflettere-28.md`, `riflettere-29.md`, `riflettere-30.md` | Lodi, Messa e sera di ogni giornata |
-| `lodi.md`, `compieta.md` | Schema delle Lodi e della Compieta, uguale per tutti i giorni |
+| `lodi-28.md`, `lodi-29.md`, `lodi-30.md` | Le Lodi di ogni giornata |
+| `compieta.md` | La Compieta, uguale per le tre sere |
 | `fonti.md` | Fonti e note sui testi |
 
 Alcune convenzioni:
@@ -33,4 +34,4 @@ Gli appunti restano solo sul telefono di ciascuno (memoria locale del browser) e
 
 ## Testi
 
-Le letture della Messa, i salmi, i cantici e gli inni di Lodi e Compieta sono in traduzione di servizio, preparata per questo libretto; nella liturgia si usano il Lezionario ambrosiano e la Liturgia delle Ore. Le citazioni bibliche brevi delle riflessioni sono dalla traduzione CEI 2008. Le mappe sono schemi indicativi.
+Le Lodi e la Compieta seguono la Liturgia delle Ore ambrosiana. Le letture della Messa sono in traduzione di servizio, preparata per questo libretto; nella celebrazione si usa il Lezionario ambrosiano. Le citazioni bibliche brevi delle riflessioni sono dalla traduzione CEI 2008. Le mappe sono schemi indicativi.

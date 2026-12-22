@@ -127,6 +127,8 @@ h1, h2, h3, h4 { font-family: var(--display); line-height: 1.2; letter-spacing: 
 .testo-lettura h3 { font-size: 1.05rem; margin: 2rem 0 .7rem; }
 .testo-lettura h4 { font-size: .92rem; margin: 1.6rem 0 .5rem; color: var(--testo-tenue); }
 .testo-lettura p { margin: 0 0 1rem; }
+.testo-lettura h5 { font-family: var(--display); font-size: .82rem; font-weight: 600; margin: 1.4rem 0 .45rem; color: var(--testo-tenue); }
+.pausa { color: var(--oro-scuro); font-style: normal; padding: 0 .1em; }
 .testo-lettura ul, .testo-lettura ol { padding-left: 1.3rem; margin: 0 0 1rem; }
 .testo-lettura li { margin-bottom: .45rem; }
 .testo-lettura li::marker { color: var(--oro-scuro); }
@@ -270,6 +272,7 @@ h3.tappa.evidenza .numero { animation: pulsa 1.4s ease-out 2; }
 .momento-corpo { padding: 0 1.15rem 1.2rem; border-top: 1px solid var(--linea); }
 .momento-corpo > :first-child { margin-top: 1.1rem; }
 .momento-corpo h3 { font-size: 1rem; margin: 2rem 0 .7rem; }
+.momento-corpo h4 { font-size: .92rem; margin: 1.6rem 0 .5rem; color: var(--testo); }
 .momento-corpo h3:first-child { margin-top: 1.2rem; }
 
 .campo, .domanda-campo { margin: .4rem 0 1.2rem; }

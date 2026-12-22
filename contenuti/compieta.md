@@ -1,103 +1,144 @@
 <div class="nota piccola">
 
-Schema semplificato per la preghiera della sera, dopo la riflessione di stasera. Chi guida legge le righe con **V.**, tutti rispondono con **R.** Le traduzioni dei testi biblici e dell'inno sono di servizio, preparate per questo libretto.
+Chi guida legge le righe in tondo, tutti rispondono con quelle in grassetto. L'asterisco segna la pausa a metà del versetto.
 
 </div>
 
-**V.** O Dio, vieni a salvarmi.
-**R.** Signore, vieni presto in mio aiuto.
+Convertici, Dio, nostra salvezza.  
+**E placa il tuo sdegno verso di noi.**
 
-Gloria al Padre e al Figlio e allo Spirito Santo, come era nel principio, ora e sempre, nei secoli dei secoli. Amen. Alleluia.
+O Dio, vieni a salvarmi.  
+**Signore vieni presto in mio aiuto.**
 
-### Esame di coscienza
+Gloria al Padre e al Figlio e allo Spirito Santo,  
+come era nel principio e ora e sempre  
+nei secoli dei secoli. Amen. Alleluia.
 
-La riflessione di stasera ci ha già aiutato a rileggere la giornata. Restiamo un momento in silenzio davanti al Signore: ringraziamo per il bene ricevuto e chiediamo perdono per ciò che non è andato.
+#### Inno
 
-Confesso a Dio onnipotente e a voi, fratelli e sorelle, che ho molto peccato in pensieri, parole, opere e omissioni, per mia colpa, mia colpa, mia grandissima colpa. E supplico la beata sempre vergine Maria, gli angeli, i santi e voi, fratelli e sorelle, di pregare per me il Signore Dio nostro.
+Prima che il giorno si chiuda,  
+a te si leva un’ultima preghiera:  
+con amore di padre  
+vegliaci nel riposo.
 
-**V.** Dio onnipotente abbia misericordia di noi, perdoni i nostri peccati e ci conduca alla vita eterna.
-**R.** Amen.
+Quieta trascorra la notte  
+e senza torbidi sogni:  
+l’astuzia del Nemico  
+non arrivi a contaminarci.
 
-### Inno – Prima che finisca la luce
+A te si innalza, o Dio, la nostra supplica  
+per Gesù Cristo Signore,  
+che nello Spirito Santo  
+vive con te nei secoli. Amen.
 
-Dall'antico inno della sera «Te lucis ante terminum» (traduzione libera).
+#### Salmodia
 
-Prima che finisca la luce,
-Creatore del mondo, ti preghiamo:
-nella tua bontà di sempre
-sii tu il nostro custode.
+##### Salmo 90
 
-Lontano fuggano i brutti sogni
-e le paure della notte;
-tieni lontano il male
-e conservaci puri.
+> **Ant.** Agli angeli il Signore ha ordinato di custodirti; \* sulle loro mani ti porteranno perché non inciampi nella pietra il tuo piede.
 
-Ascoltaci, Padre onnipotente,
-per Gesù Cristo Signore,
-che regna con te nei secoli
-insieme allo Spirito Santo. Amen.
+Tu che abiti al riparo dell’Altissimo \*  
+e dimori all'ombra dell’Onnipotente,  
+di’ al Signore: «Mio rifugio e mia fortezza, \*  
+mio Dio, in cui confido».
 
-### Salmo 4, 2.4-5.7-9
+Egli ti libererà dal laccio del cacciatore, \*  
+dalla peste che distrugge.  
+Ti coprirà con le sue penne \*  
+sotto le sue ali troverai rifugio.
 
-*Antifona.* In pace mi corico e subito mi addormento.
+La sua fedeltà ti sarà scudo e corazza; \*  
+non temerai i terrori della notte
 
-Quando ti chiamo, rispondimi, Dio che mi fai giustizia:
-quando ero alle strette mi hai dato respiro;
-abbi pietà di me, ascolta la mia preghiera.
+né la freccia che vola di giorno,  
+la peste che vaga nelle tenebre, \*  
+lo sterminio che devasta a mezzogiorno.
 
-Sappiate che il Signore fa meraviglie per chi gli è fedele:
-il Signore mi ascolta quando lo invoco.
-Tremate e non peccate;
-sul vostro letto, in silenzio, parlate al vostro cuore.
+Mille cadranno al tuo fianco e diecimila alla tua destra; \*  
+ma nulla ti potrà colpire.
 
-Molti dicono: «Chi ci farà vedere il bene?».
-Fa' risplendere su di noi, Signore, la luce del tuo volto.
-Hai messo nel mio cuore più gioia
-di quanta ne abbiano loro quando abbondano grano e vino.
+Solo che tu guardi, con i tuoi occhi \*  
+vedrai il castigo degli empi.  
+Poiché tuo rifugio è il Signore \*  
+e hai fatto dell’Altissimo la tua dimora,
 
-In pace mi corico e subito mi addormento:
-tu solo, Signore, mi fai vivere al sicuro.
+non ti potrà colpire la sventura, \*  
+nessun colpo cadrà sulla tua tenda.  
+Egli darà ordine ai suoi angeli \*  
+di custodirti in tutti i tuoi passi.
 
-Gloria al Padre e al Figlio e allo Spirito Santo, come era nel principio, ora e sempre, nei secoli dei secoli. Amen.
+Sulle loro mani ti porteranno \*  
+perché non inciampi nella pietra il tuo piede.  
+Camminerai su aspidi e vipere, \*  
+schiaccerai leoni e draghi.
 
-*Antifona.* In pace mi corico e subito mi addormento.
+Lo salverò, perché a me si è affidato; \*  
+lo esalterò, perché ha conosciuto il mio nome.
 
-### Lettura breve – Geremia 14,9
+Mi invocherà e gli darò risposta; presso di lui sarò nella sventura, \*  
+lo salverò e lo renderò glorioso.
 
-Tu sei in mezzo a noi, Signore, e noi portiamo il tuo nome: non abbandonarci, Signore nostro Dio.
+Lo sazierò di lunghi giorni \*  
+e gli mostrerò la mia salvezza.
 
-### Responsorio
+**Gloria.**
 
-**V.** Nelle tue mani, Signore, affido il mio spirito.
-**R.** Nelle tue mani, Signore, affido il mio spirito.
-**V.** Tu ci hai riscattati, Signore, Dio fedele.
-**R.** Affido il mio spirito.
-**V.** Gloria al Padre e al Figlio e allo Spirito Santo.
-**R.** Nelle tue mani, Signore, affido il mio spirito.
+> **Ant.** Agli angeli il Signore ha ordinato di custodirti; \* sulle loro mani ti porteranno perché non inciampi nella pietra il tuo piede.
 
-### Cantico di Simeone – Luca 2,29-32
+#### Lettura breve
 
-*Antifona.* Salvaci, Signore, quando vegliamo, custodiscici mentre dormiamo: il nostro cuore vegli con Cristo e il nostro corpo riposi nella pace.
+*Ap 22,4-5*
 
-Ora, Signore, lascia che il tuo servo
-se ne vada in pace, come hai promesso,
-perché i miei occhi hanno visto la tua salvezza,
-che hai preparato davanti a tutti i popoli:
-luce che si rivela alle genti
-e gloria del tuo popolo, Israele.
+Gli eletti vedranno la faccia del Signore e porteranno il suo nome sulla fronte.  
+Non vi sarà più notte e non avranno più bisogno di luce di lampada, né di luce di sole, perché il Signore Dio li illuminerà e regneranno nei secoli dei secoli.
 
-Gloria al Padre e al Figlio e allo Spirito Santo, come era nel principio, ora e sempre, nei secoli dei secoli. Amen.
+Custodiscimi, Signore.  
+**Custodiscimi, Signore, \* come pupilla degli occhi.**
 
-*Antifona.* Salvaci, Signore, quando vegliamo, custodiscici mentre dormiamo: il nostro cuore vegli con Cristo e il nostro corpo riposi nella pace.
+Proteggimi all’ombra delle tue ali.  
+**Come pupilla degli occhi.**
 
-### Orazione
+Gloria al Padre e al Figlio e allo Spirito Santo.  
+**Custodiscimi, Signore, \* come pupilla degli occhi.**
 
-Signore Gesù, Bambino di Betlemme, che hai accettato di dormire in una mangiatoia, veglia su di noi questa notte, nell'ostello o sul pullman, e sulle persone che amiamo e che sono lontane. Domani svegliaci con il cuore pronto a cercarti ancora. Tu che vivi e regni nei secoli dei secoli.
-**R.** Amen.
+#### Cantico di Simeone
 
-**V.** Il Signore onnipotente ci conceda una notte tranquilla e una fine santa.
-**R.** Amen.
+*Cantico – Lc 2,29-32*
 
-### Alla Madonna
+> **Ant.** Salvaci, Signore nella veglia, difendici nel sonno; \* il cuore vegli con Cristo, e il corpo riposi nella pace.
 
-Salve, Regina, madre di misericordia, vita, dolcezza e speranza nostra, salve. A te ricorriamo, esuli figli di Eva; a te sospiriamo, gementi e piangenti in questa valle di lacrime. Orsù dunque, avvocata nostra, rivolgi a noi gli occhi tuoi misericordiosi. E mostraci, dopo questo esilio, Gesù, il frutto benedetto del tuo seno. O clemente, o pia, o dolce Vergine Maria.
+Ora lascia, o Signore, che il tuo servo \*  
+vada in pace secondo la tua parola;
+
+perché i miei occhi han visto la tua salvezza, \*  
+preparata da te davanti a tutti i popoli,
+
+luce per illuminare le genti \*  
+e gloria del tuo popolo Israele.
+
+**Gloria.**
+
+> **Ant.** Salvaci, Signore nella veglia, difendici nel sonno; \* il cuore vegli con Cristo, e il corpo riposi nella pace.
+
+#### Orazione
+
+Nei nostri cuori risplenda, Padre, la luce della tua verità, e sia distrutta per sempre la falsità del Nemico. Per Cristo nostro Signore.
+
+#### Antifona alla B.V. Maria
+
+O santa Madre del Redentore,  
+porta dei cieli, stella del mare,  
+soccorri il tuo popolo  
+che anela a risorgere.  
+Tu che, accogliendo il saluto dell’angelo,  
+nello stupore di tutto il creato  
+hai generato il tuo Creatore,  
+madre sempre vergine,  
+pietà di noi peccatori.
+
+*Prima della conclusione si può lodevolmente inserire un breve esame di coscienza.*
+
+#### Conclusione
+
+Dormiamo in pace.  
+**Vigiliamo in Cristo**
