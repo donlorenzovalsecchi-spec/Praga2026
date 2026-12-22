@@ -33,4 +33,4 @@ Gli appunti restano solo sul telefono di ciascuno (memoria locale del browser) e
 
 ## Testi
 
-Le letture della Messa, i salmi, i cantici e gli inni di Lodi e Compieta sono in traduzione di servizio, preparata per questo libretto; nella liturgia si usano il Lezionario ambrosiano e la Liturgia delle Ore. Le citazioni bibliche brevi delle tappe sono dalla traduzione CEI 2008. Le mappe sono schemi indicativi.
+Le letture della Messa, i salmi, i cantici e gli inni di Lodi e Compieta sono in traduzione di servizio, preparata per questo libretto; nella liturgia si usano il Lezionario ambrosiano e la Liturgia delle Ore. Le citazioni bibliche brevi delle riflessioni sono dalla traduzione CEI 2008. Le mappe sono schemi indicativi.

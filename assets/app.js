@@ -15,9 +15,9 @@
     30: { luogo: "Norimberga", titolo: "Castello e centro storico" },
   };
   const RIFLETTERE = {
-    28: { titolo: "Contare i giorni", sotto: "Lodi, Messa, tappa 1 e Compieta" },
-    29: { titolo: "Ricordare e servire", sotto: "Lodi, Messa al Bambino di Praga, tappa 2 e Compieta" },
-    30: { titolo: "Custodire", sotto: "Lodi, Messa e, sul pullman, tappa 3 e Compieta" },
+    28: { titolo: "Contare i giorni", sotto: "Lodi, Messa, riflessione della sera e Compieta" },
+    29: { titolo: "Ricordare e servire", sotto: "Lodi, Messa al Bambino di Praga, riflessione della sera e Compieta" },
+    30: { titolo: "Custodire", sotto: "Lodi, Messa e, sul pullman, riflessione e Compieta" },
   };
   const COLORI = ["rosso", "blu", "verde", "viola", "grigio"];
   const CHIAVE_APPUNTI = "sulponte.appunti.v1";
@@ -564,7 +564,7 @@
       vista.innerHTML = `<div class="colonna"><div class="vuoto" style="margin-top:2rem"><p>Questa pagina non si è caricata. Se sei senza rete, aprila una volta con la connessione: poi resterà disponibile anche offline.</p></div></div>`;
       console.error(e);
     }
-    if (cambioPagina && !parti[2]) window.scrollTo(0, 0);
+    if (cambioPagina && !parti[2] && !(nome === "programma" && parti[1])) window.scrollTo(0, 0);
     ultimaVista = chiave;
     document.title = { programma: "Sul ponte – Praga 2026", visite: "Visite – Sul ponte", riflettere: "Per riflettere – Sul ponte", appunti: "I miei appunti – Sul ponte" }[nome];
   }

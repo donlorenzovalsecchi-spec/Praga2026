@@ -74,7 +74,13 @@ In quel tempo. Mentre il Signore Gesù parlava, una donna in mezzo alla folla al
 
 ## Sera sul pullman: custodire {.sera}
 
-**Tappa 3 – Il Ponte Carlo.** Il Ponte Carlo è il cuore di questo libretto. Da qui, la notte del 20 marzo 1393, il corpo di Giovanni Nepomuceno fu gettato nella Moldava per ordine del re.
+Il Ponte Carlo è il cuore di questo libretto. Da lì, la notte del 20 marzo 1393, il corpo di Giovanni Nepomuceno fu gettato nella Moldava per ordine del re. Ci siamo passati due volte; oggi siamo stati a Norimberga e adesso, sul pullman che ci riporta a casa, raccogliamo tutto il viaggio con una parola: custodire.
+
+<div class="nota">
+
+**Prima di leggere.** Facciamo un minuto di silenzio e ripensiamo alla giornata: un luogo, un volto, una frase che ci è rimasta addosso.
+
+</div>
 
 ### Da ascoltare
 
@@ -100,9 +106,15 @@ Fu beatificato nel 1721 e canonizzato nel 1729. La sua festa è il 16 maggio. È
 
 ### Per riflettere
 
-Oggi tutto si dice, si inoltra, si condivide: uno screenshot, un vocale, una storia. Giovanni Nepomuceno ci ricorda che alcune cose si custodiscono: una confidenza, il segreto di un amico, il buon nome di chi non è presente. Il suo silenzio non è vuoto, è fedeltà.
+**Un mondo dove tutto si inoltra.** Oggi tutto si dice, si inoltra, si condivide: uno screenshot, un vocale, una storia che dura ventiquattro ore. Basta un attimo per far girare un segreto, una foto, una frase detta in confidenza. Giovanni Nepomuceno ci ricorda che alcune cose si custodiscono: una confidenza, il segreto di un amico, il buon nome di chi non è presente. Il suo silenzio non è vuoto, è fedeltà. Ha taciuto non perché non avesse niente da dire, ma perché qualcuno si era fidato di lui.
 
-Nella Chiesa il segreto della confessione è inviolabile: il prete non può rivelare nulla, a nessuno, mai. Per questo possiamo dire tutto di noi a Dio senza paura. E nell’Ottava di Natale la Scrittura ci mostra Maria che custodisce nel cuore ciò che non capisce ancora. Custodire non vuol dire chiudere, ma fare spazio.
+**Una guardia alla bocca.** Il Salmo chiede: «Poni, Signore, una guardia alla mia bocca». Le parole possono costruire o distruggere: la Lettera di Giacomo dice che la lingua è piccola, ma può incendiare una foresta. Spesso facciamo male agli altri non con i gesti, ma con quello che diciamo di loro quando non ci sono, o con quello che scriviamo in un gruppo. Custodire il buon nome di qualcuno è una forma concreta di carità, e a volte chiede coraggio: cambiare discorso, non inoltrare, prendere le difese di chi è assente.
+
+**Un segreto che libera.** Nella Chiesa il segreto della confessione è inviolabile: il prete non può rivelare nulla, a nessuno, mai. Secondo la tradizione Giovanni Nepomuceno è morto proprio per questo. Per questo possiamo dire tutto di noi a Dio senza paura: quello che diciamo nella confessione non diventerà mai un'arma contro di noi. È un luogo sicuro, dove possiamo essere sinceri fino in fondo e uscire più leggeri.
+
+**Maria custodiva.** Nell'Ottava di Natale il Vangelo ci mostra Maria che «custodiva tutte queste cose, meditandole nel suo cuore». Maria non capiva tutto: i pastori, gli angeli, la mangiatoia, la fuga in Egitto. Non ha buttato via niente e non ha preteso di spiegare subito tutto: ha conservato, e ha lasciato che le cose maturassero. Custodire non vuol dire chiudere, ma fare spazio. Anche questo viaggio ci lascia molte cose da custodire: un luogo, una parola, una domanda, un volto. Non tutto va raccontato o postato subito; alcune cose hanno bisogno di restare nel cuore per diventare nostre. Oggi, nel Vangelo della Messa, Gesù ha chiamato beati proprio quelli che ascoltano la parola di Dio e la custodiscono.
+
+**Custoditi, per custodire.** Gesù dice che perfino i capelli del nostro capo sono contati: Dio custodisce ciascuno con un'attenzione che arriva ai dettagli. Prima di custodire gli altri, possiamo lasciarci custodire. In questi giorni lo abbiamo visto in tanti modi: i nomi della Sinagoga Pinkas, la nonna di Venceslao, il silenzio di Giovanni, il Bambino di Praga; e a Norimberga, davanti alla Frauenkirche costruita sulle rovine della sinagoga, abbiamo capito che anche la memoria ha bisogno di custodi. Adesso, tornando a casa, tocca a noi: custodire le confidenze degli amici, le persone che ci sono affidate, la fede ricevuta. Come il ponte, che da più di sei secoli tiene unite due rive.
 
 ### Da custodire
 

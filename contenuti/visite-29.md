@@ -1,6 +1,6 @@
 <div class="mappa" data-src="mappe/praga-29.svg" data-alt="Mappa dell'itinerario di martedì 29 dicembre"></div>
 
-<p class="suggerimento">Tocca un numero sulla mappa per aprire la scheda della tappa.</p>
+<p class="suggerimento">Tocca un numero sulla mappa per leggere la scheda di quel luogo.</p>
 
 ## Mattina: il Castello {.rosso}
 

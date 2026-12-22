@@ -1,6 +1,6 @@
 <div class="mappa" data-src="mappe/norimberga-30.svg" data-alt="Mappa dell'itinerario di mercoledì 30 dicembre a Norimberga"></div>
 
-<p class="suggerimento">Tocca un numero sulla mappa per aprire la scheda della tappa.</p>
+<p class="suggerimento">Tocca un numero sulla mappa per leggere la scheda di quel luogo.</p>
 
 Norimberga è stata una delle città più importanti del Sacro Romano Impero, e un filo la lega a Praga: Carlo IV.
 

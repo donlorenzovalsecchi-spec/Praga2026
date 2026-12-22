@@ -99,7 +99,13 @@ perché non ci sono più».
 
 ## Sera: contare i giorni {.sera}
 
-**Tappa 1 – La Città Vecchia e l'Orologio.** L’Orologio astronomico misura il tempo dal 1410 ed è il più antico del suo genere ancora in funzione. Arriviamo qui negli ultimi giorni dell’anno: il momento giusto per chiederci come abbiamo vissuto il tempo che ci è stato dato.
+Stamattina abbiamo percorso la Via Reale fino al Ponte Carlo e ci siamo fermati sotto l'Orologio astronomico, che misura il tempo dal 1410 ed è il più antico del suo genere ancora in funzione. Siamo negli ultimi giorni dell'anno: il momento giusto per chiederci come abbiamo vissuto il tempo che ci è stato dato.
+
+<div class="nota">
+
+**Prima di leggere.** Facciamo un minuto di silenzio e ripensiamo alla giornata: un luogo, un volto, una frase che ci è rimasta addosso.
+
+</div>
 
 ### Da ascoltare
 
@@ -117,9 +123,15 @@ perché non ci sono più».
 
 ### Per riflettere
 
-L’Orologio non segna solo le ore: mostra il cielo. Il tempo degli uomini sta dentro un tempo più grande. In alto ci sono le paure dei praghesi di sei secoli fa: apparire, possedere, divertirsi rimandando tutto, morire. A ogni ora lo scheletro suona la campana e il Turco scuote la testa, come a dire: «Non ancora».
+**Un orologio che mostra il cielo.** Per sapere che ore sono bastava una campana. I praghesi del Quattrocento hanno voluto mettere sulla torre del Municipio, nel cuore della vita della città, il cielo intero: il sole, la luna, le stelle, i segni dello zodiaco. È come se dicessero: il tempo dei mercati, delle tasse e degli affari sta dentro un tempo più grande, che non decidiamo noi. Anche le nostre giornate, piene di orari, notifiche e scadenze, stanno sotto un cielo. Il Salmo chiede a Dio proprio questo: «Insegnaci a contare i nostri giorni». Non per paura che finiscano, ma per accorgerci che sono un dono e per viverli con un cuore saggio.
 
-Poi passano gli Apostoli e alla fine canta il gallo. È il gallo di Pietro: ricorda una caduta, ma anche un perdono e un nuovo inizio. Dal Natale il tempo non è più vuoto: Dio ci è entrato.
+**Le quattro figure.** Ai lati del quadrante, a ogni ora, si muovono la Vanità con lo specchio, l'Avaro con la borsa, il Turco che rappresenta il piacere e la Morte che suona la campana. Sono le tentazioni di sei secoli fa, ma non sono così lontane: apparire, cioè vivere per come ci vedono gli altri; possedere, cioè misurarci da quello che abbiamo; divertirci rimandando tutto il resto. Quando lo scheletro suona, le altre figure scuotono la testa: «Non ancora, non tocca a me». È il modo più comune di sprecare il tempo: pensare che le cose importanti, una telefonata, una scelta, un perdono, si possano sempre fare domani.
+
+**Poi passano gli Apostoli.** L'Orologio però non finisce con lo scheletro. Si aprono due finestrelle e passano i dodici Apostoli: pescatori e peccatori, gente qualunque che un giorno ha incontrato Gesù e ha deciso di spendere per lui il proprio tempo. Alla fine canta il gallo. Per un cristiano quel gallo ha un nome preciso: è quello che cantò quando Pietro rinnegò Gesù per tre volte. Pietro pianse, ma quella caduta non fu la fine della sua storia: Gesù risorto lo perdonò e gli affidò la Chiesa. Il gallo ricorda una caduta e annuncia un nuovo inizio. Ogni ora può essere quella giusta per ricominciare.
+
+**La pienezza del tempo.** Siamo nell'Ottava di Natale, e san Paolo scrive che «quando venne la pienezza del tempo, Dio mandò il suo Figlio». Dio non ha guardato la storia dall'alto, come il sole dorato che gira sopra le teste dei passanti in piazza: ci è entrato, con un calendario, un'età, una famiglia, perfino una fuga di notte verso l'Egitto. Dal Natale nessun giorno è vuoto, neppure quelli faticosi o sprecati: possono essere tutti abitati da lui. Qoèlet dice che Dio «ha fatto bella ogni cosa a suo tempo». A volte la bellezza di un periodo la capiamo solo dopo, guardandolo da lontano, come proviamo a fare stasera con il 2026.
+
+**Un santo per ogni giorno.** Sotto il quadrante c'è il calendario dipinto da Mánes, con il nome di un santo per ogni giorno dell'anno. Nessun giorno è senza qualcuno che lo ha vissuto bene prima di noi: il tempo non lo attraversiamo da soli. Oggi la Chiesa ricorda i Santi Innocenti, i bambini di Betlemme che non hanno avuto il tempo di diventare grandi. Ci ricordano che il valore di una vita non si misura da quanto dura, ma dall'amore che la custodisce.
 
 ### Il bilancio dell'anno
 

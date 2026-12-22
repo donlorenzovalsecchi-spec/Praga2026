@@ -1,6 +1,6 @@
 <div class="nota piccola">
 
-Schema semplificato per la preghiera della sera, dopo la riflessione della tappa. Chi guida legge le righe con **V.**, tutti rispondono con **R.** Le traduzioni dei testi biblici e dell'inno sono di servizio, preparate per questo libretto.
+Schema semplificato per la preghiera della sera, dopo la riflessione di stasera. Chi guida legge le righe con **V.**, tutti rispondono con **R.** Le traduzioni dei testi biblici e dell'inno sono di servizio, preparate per questo libretto.
 
 </div>
 
@@ -11,7 +11,7 @@ Gloria al Padre e al Figlio e allo Spirito Santo, come era nel principio, ora e 
 
 ### Esame di coscienza
 
-La riflessione della tappa ci ha già aiutato a rileggere la giornata. Restiamo un momento in silenzio davanti al Signore: ringraziamo per il bene ricevuto e chiediamo perdono per ciò che non è andato.
+La riflessione di stasera ci ha già aiutato a rileggere la giornata. Restiamo un momento in silenzio davanti al Signore: ringraziamo per il bene ricevuto e chiediamo perdono per ciò che non è andato.
 
 Confesso a Dio onnipotente e a voi, fratelli e sorelle, che ho molto peccato in pensieri, parole, opere e omissioni, per mia colpa, mia colpa, mia grandissima colpa. E supplico la beata sempre vergine Maria, gli angeli, i santi e voi, fratelli e sorelle, di pregare per me il Signore Dio nostro.
 

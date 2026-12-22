@@ -1,6 +1,6 @@
 <div class="mappa" data-src="mappe/praga-28.svg" data-alt="Mappa dell'itinerario di lunedì 28 dicembre"></div>
 
-<p class="suggerimento">Tocca un numero sulla mappa per aprire la scheda della tappa.</p>
+<p class="suggerimento">Tocca un numero sulla mappa per leggere la scheda di quel luogo.</p>
 
 ## Mattina: la Città Vecchia {.rosso}
 
@@ -66,7 +66,7 @@ Stretta e tortuosa, parte dalla piccola piazza Malé náměstí e arriva fino al
 
 ### [11] La Torre del Ponte della Città Vecchia
 
-È considerata una delle più belle torri gotiche d’Europa: da qui Peter Parler cominciò a costruire il ponte. Sulla facciata verso la città guardate le statue sedute di Carlo IV e di suo figlio Venceslao IV, con san Vito, protettore del ponte, tra loro; più in alto stanno san Procopio e san Sigismondo. La storia del ponte e delle sue statue è nella tappa 3.
+È considerata una delle più belle torri gotiche d’Europa: da qui Peter Parler cominciò a costruire il ponte. Sulla facciata verso la città guardate le statue sedute di Carlo IV e di suo figlio Venceslao IV, con san Vito, protettore del ponte, tra loro; più in alto stanno san Procopio e san Sigismondo. La storia del ponte e delle sue statue è nelle visite di domani.
 
 ### [★] La statua di san Giovanni Nepomuceno
 
