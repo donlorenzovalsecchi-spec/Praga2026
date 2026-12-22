@@ -20,22 +20,102 @@
       "codice": "cs-CZ",
       "nota": "In ceco l'accento cade sempre sulla prima sillaba.",
       "voci": [
-        { "testo": "Ahoj!", "it": "Ciao!", "pronuncia": "àhoi" },
-        { "testo": "Dobrý den.", "it": "Buongiorno.", "pronuncia": "dòbrii den" },
-        { "testo": "Dobrý večer.", "it": "Buonasera.", "pronuncia": "dòbrii vècer" },
-        { "testo": "Děkuji.", "it": "Grazie.", "pronuncia": "diékuii" },
-        { "testo": "Prosím.", "it": "Per favore. Prego.", "pronuncia": "pròsiim" },
-        { "testo": "Promiňte.", "it": "Mi scusi.", "pronuncia": "pròmignte" },
-        { "testo": "Ano. Ne.", "it": "Sì. No.", "pronuncia": "àno. ne" },
-        { "testo": "Kolik to stojí?", "it": "Quanto costa?", "pronuncia": "kòlik to stòii" },
-        { "testo": "Zaplatím, prosím.", "it": "Il conto, per favore.", "pronuncia": "zàplatiim, pròsiim" },
-        { "testo": "Kde je toaleta?", "it": "Dov'è il bagno?", "pronuncia": "gde ie tòaleta" },
-        { "testo": "Mluvíte anglicky?", "it": "Parla inglese?", "pronuncia": "mlùviite ànglitski" },
-        { "testo": "Nemluvím česky.", "it": "Non parlo ceco.", "pronuncia": "nèmluviim cèski" },
-        { "testo": "Ztratil jsem se. Ztratila jsem se.", "it": "Mi sono perso. Mi sono persa.", "pronuncia": "ztràtil sem se. ztràtila sem se" },
-        { "testo": "Pomoc!", "it": "Aiuto!", "pronuncia": "pòmots" },
-        { "testo": "Na zdraví!", "it": "Salute! (per brindare)", "pronuncia": "na zdràvii" },
-        { "testo": "Na shledanou.", "it": "Arrivederci.", "pronuncia": "na skhlèdanou" }
+        {
+          "testo": "Ahoj!",
+          "it": "Ciao!",
+          "pronuncia": "àhoi",
+          "audio": "audio/cs-01.mp3"
+        },
+        {
+          "testo": "Dobrý den.",
+          "it": "Buongiorno.",
+          "pronuncia": "dòbrii den",
+          "audio": "audio/cs-02.mp3"
+        },
+        {
+          "testo": "Dobrý večer.",
+          "it": "Buonasera.",
+          "pronuncia": "dòbrii vècer",
+          "audio": "audio/cs-03.mp3"
+        },
+        {
+          "testo": "Děkuji.",
+          "it": "Grazie.",
+          "pronuncia": "diékuii",
+          "audio": "audio/cs-04.mp3"
+        },
+        {
+          "testo": "Prosím.",
+          "it": "Per favore. Prego.",
+          "pronuncia": "pròsiim",
+          "audio": "audio/cs-05.mp3"
+        },
+        {
+          "testo": "Promiňte.",
+          "it": "Mi scusi.",
+          "pronuncia": "pròmignte",
+          "audio": "audio/cs-06.mp3"
+        },
+        {
+          "testo": "Ano. Ne.",
+          "it": "Sì. No.",
+          "pronuncia": "àno. ne",
+          "audio": "audio/cs-07.mp3"
+        },
+        {
+          "testo": "Kolik to stojí?",
+          "it": "Quanto costa?",
+          "pronuncia": "kòlik to stòii",
+          "audio": "audio/cs-08.mp3"
+        },
+        {
+          "testo": "Zaplatím, prosím.",
+          "it": "Il conto, per favore.",
+          "pronuncia": "zàplatiim, pròsiim",
+          "audio": "audio/cs-09.mp3"
+        },
+        {
+          "testo": "Kde je toaleta?",
+          "it": "Dov'è il bagno?",
+          "pronuncia": "gde ie tòaleta",
+          "audio": "audio/cs-10.mp3"
+        },
+        {
+          "testo": "Mluvíte anglicky?",
+          "it": "Parla inglese?",
+          "pronuncia": "mlùviite ànglitski",
+          "audio": "audio/cs-11.mp3"
+        },
+        {
+          "testo": "Nemluvím česky.",
+          "it": "Non parlo ceco.",
+          "pronuncia": "nèmluviim cèski",
+          "audio": "audio/cs-12.mp3"
+        },
+        {
+          "testo": "Ztratil jsem se. Ztratila jsem se.",
+          "it": "Mi sono perso. Mi sono persa.",
+          "pronuncia": "ztràtil sem se. ztràtila sem se",
+          "audio": "audio/cs-13.mp3"
+        },
+        {
+          "testo": "Pomoc!",
+          "it": "Aiuto!",
+          "pronuncia": "pòmots",
+          "audio": "audio/cs-14.mp3"
+        },
+        {
+          "testo": "Na zdraví!",
+          "it": "Salute! (per brindare)",
+          "pronuncia": "na zdràvii",
+          "audio": "audio/cs-15.mp3"
+        },
+        {
+          "testo": "Na shledanou.",
+          "it": "Arrivederci.",
+          "pronuncia": "na skhlèdanou",
+          "audio": "audio/cs-16.mp3"
+        }
       ]
     },
     {
@@ -44,17 +124,72 @@
       "codice": "de-DE",
       "nota": "",
       "voci": [
-        { "testo": "Guten Tag!", "it": "Buongiorno!", "pronuncia": "gùten tak" },
-        { "testo": "Danke schön.", "it": "Grazie mille.", "pronuncia": "dànke sciöön" },
-        { "testo": "Bitte.", "it": "Per favore. Prego.", "pronuncia": "bìtte" },
-        { "testo": "Entschuldigung.", "it": "Mi scusi.", "pronuncia": "entsciùldigung" },
-        { "testo": "Was kostet das?", "it": "Quanto costa?", "pronuncia": "vas kòstet das" },
-        { "testo": "Die Rechnung, bitte.", "it": "Il conto, per favore.", "pronuncia": "di rèchnung, bìtte" },
-        { "testo": "Wo ist die Toilette?", "it": "Dov'è il bagno?", "pronuncia": "vo ist di toalètte" },
-        { "testo": "Sprechen Sie Englisch?", "it": "Parla inglese?", "pronuncia": "sprèchen si ènglisc" },
-        { "testo": "Drei im Weggla, bitte!", "it": "Tre salsicce nel panino, per favore! (in dialetto di Norimberga)", "pronuncia": "drai im vègla, bìtte" },
-        { "testo": "Prost!", "it": "Salute! (per brindare)", "pronuncia": "prost" },
-        { "testo": "Auf Wiedersehen!", "it": "Arrivederci!", "pronuncia": "auf vìdersee-en" }
+        {
+          "testo": "Guten Tag!",
+          "it": "Buongiorno!",
+          "pronuncia": "gùten tak",
+          "audio": "audio/de-01.mp3"
+        },
+        {
+          "testo": "Danke schön.",
+          "it": "Grazie mille.",
+          "pronuncia": "dànke sciöön",
+          "audio": "audio/de-02.mp3"
+        },
+        {
+          "testo": "Bitte.",
+          "it": "Per favore. Prego.",
+          "pronuncia": "bìtte",
+          "audio": "audio/de-03.mp3"
+        },
+        {
+          "testo": "Entschuldigung.",
+          "it": "Mi scusi.",
+          "pronuncia": "entsciùldigung",
+          "audio": "audio/de-04.mp3"
+        },
+        {
+          "testo": "Was kostet das?",
+          "it": "Quanto costa?",
+          "pronuncia": "vas kòstet das",
+          "audio": "audio/de-05.mp3"
+        },
+        {
+          "testo": "Die Rechnung, bitte.",
+          "it": "Il conto, per favore.",
+          "pronuncia": "di rèchnung, bìtte",
+          "audio": "audio/de-06.mp3"
+        },
+        {
+          "testo": "Wo ist die Toilette?",
+          "it": "Dov'è il bagno?",
+          "pronuncia": "vo ist di toalètte",
+          "audio": "audio/de-07.mp3"
+        },
+        {
+          "testo": "Sprechen Sie Englisch?",
+          "it": "Parla inglese?",
+          "pronuncia": "sprèchen si ènglisc",
+          "audio": "audio/de-08.mp3"
+        },
+        {
+          "testo": "Drei im Weggla, bitte!",
+          "it": "Tre salsicce nel panino, per favore! (in dialetto di Norimberga)",
+          "pronuncia": "drai im vègla, bìtte",
+          "audio": "audio/de-09.mp3"
+        },
+        {
+          "testo": "Prost!",
+          "it": "Salute! (per brindare)",
+          "pronuncia": "prost",
+          "audio": "audio/de-10.mp3"
+        },
+        {
+          "testo": "Auf Wiedersehen!",
+          "it": "Arrivederci!",
+          "pronuncia": "auf vìdersee-en",
+          "audio": "audio/de-11.mp3"
+        }
       ]
     }
   ]

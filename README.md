@@ -20,6 +20,7 @@ Tutti i testi sono nella cartella `contenuti/`, in Markdown, e si possono modifi
 | `compieta.md` | La Compieta, uguale per le tre sere |
 | `fonti.md` | Fonti e note sui testi |
 | `viaggio.json` | Sezione «In viaggio»: indirizzo dell'ostello, telefono del don, cambio corona–euro, frasi utili in ceco e tedesco |
+| `../audio/` | Gli audio delle frasi utili (voci sintetiche Piper, CC0): se si cambia il testo di una frase, va rigenerato il suo file, altrimenti si può togliere il campo `audio` e l'app userà la voce del telefono |
 
 Alcune convenzioni:
 

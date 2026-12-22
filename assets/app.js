@@ -730,6 +730,25 @@
     u.onend = u.onerror = () => btn.classList.remove("attivo");
     speechSynthesis.speak(u);
   }
+  // audio registrati: si scaricano in anticipo, così suonano subito e anche senza rete
+  const audioPronti = new Map();
+  let audioCorrente = null;
+  function preparaAudio(src) {
+    if (audioPronti.has(src)) return;
+    audioPronti.set(src, null);
+    fetch(src).then((r) => (r.ok ? r.blob() : Promise.reject())).then((b) => audioPronti.set(src, URL.createObjectURL(b))).catch(() => audioPronti.delete(src));
+  }
+  function suona(src, btn, ripiego) {
+    if (audioCorrente) { audioCorrente.pause(); audioCorrente = null; }
+    if (window.speechSynthesis) speechSynthesis.cancel();
+    $$(".parla.attivo").forEach((b) => b.classList.remove("attivo"));
+    const a = new Audio(audioPronti.get(src) || src);
+    audioCorrente = a;
+    btn.classList.add("attivo");
+    const fine = () => btn.classList.remove("attivo");
+    a.addEventListener("ended", fine); a.addEventListener("pause", fine);
+    a.play().catch(() => { fine(); ripiego(); });
+  }
   const numero = (s) => parseFloat(String(s).replace(/\s/g, "").replace(",", "."));
   const formato = (n, cifre = 2) => isFinite(n) ? n.toLocaleString("it-IT", { minimumFractionDigits: 0, maximumFractionDigits: cifre }) : "";
   const ALTOPARLANTE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>';
@@ -766,7 +785,7 @@
 
       <section class="strumento" id="frasi">
         <h2>Frasi utili</h2>
-        <p class="strumento-intro">Tocca l'altoparlante per sentire la frase. La voce è quella del telefono: se manca la lingua, segui la pronuncia scritta.</p>
+        <p class="strumento-intro">Tocca l'altoparlante per sentire la frase: gli audio funzionano anche senza rete.</p>
         ${frasi}
       </section>
 
@@ -785,9 +804,11 @@
       </section>
     </div>`;
 
+    dati.frasi.forEach((gr) => gr.voci.forEach((v) => { if (v.audio) preparaAudio(v.audio); }));
     $$(".parla", vista).forEach((b) => b.addEventListener("click", () => {
       const gr = dati.frasi[+b.dataset.g], v = gr.voci[+b.dataset.v];
-      parla(v.testo, gr.codice, gr.lingua, b);
+      const sintesi = () => parla(v.testo, gr.codice, gr.lingua, b);
+      if (v.audio) suona(v.audio, b, sintesi); else sintesi();
     }));
     $('[data-azione="tassista"]', vista).addEventListener("click", () => {
       $("#tassista-nome").textContent = a.nome;
