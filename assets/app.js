@@ -575,14 +575,17 @@
   async function naviga() {
     const parti = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
     const nome = ["programma", "visite", "riflettere", "appunti"].includes(parti[0]) ? parti[0] : "programma";
+    const chiave = parti.slice(0, 2).join("/");
+    const cambioPagina = chiave !== ultimaVista;
+    // si torna in cima prima di cambiare pagina, così una pagina corta non resta «sollevata»
+    const inCima = cambioPagina && !parti[2] && !(nome === "programma" && parti[1]);
+    if (inCima) window.scrollTo(0, 0);
     $$(".vista").forEach((v) => { v.hidden = v.dataset.vista !== nome; });
     $$(".barra a").forEach((a) => { if (a.dataset.tab === nome) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     const bApp = $(".bottone-appunti");
     if (nome === "appunti") bApp.setAttribute("aria-current", "page"); else bApp.removeAttribute("aria-current");
     if (nome !== "visite") { if (osservaMappa) osservaMappa.disconnect(); mostraTornaMappa(false); }
     const vista = $(`#vista-${nome}`);
-    const chiave = parti.slice(0, 2).join("/");
-    const cambioPagina = chiave !== ultimaVista;
     try {
       if (nome === "programma") await vistaProgramma(vista, parti[1]);
       else if (nome === "visite") await vistaVisite(vista, parti[1], parti[2]);
@@ -592,7 +595,7 @@
       vista.innerHTML = `<div class="colonna"><div class="vuoto" style="margin-top:2rem"><p>Questa pagina non si è caricata. Se sei senza rete, aprila una volta con la connessione: poi resterà disponibile anche offline.</p></div></div>`;
       console.error(e);
     }
-    if (cambioPagina && !parti[2] && !(nome === "programma" && parti[1])) window.scrollTo(0, 0);
+    if (inCima) window.scrollTo(0, 0);
     ultimaVista = chiave;
     document.title = { programma: "Sul ponte – Praga 2026", visite: "Visite – Sul ponte", riflettere: "Per riflettere – Sul ponte", appunti: "I miei appunti – Sul ponte" }[nome];
   }

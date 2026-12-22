@@ -1,5 +1,5 @@
 /* Sul ponte – service worker: tiene l'app disponibile anche senza rete */
-const VERSIONE = "sulponte-v7";
+const VERSIONE = "sulponte-v8";
 const FILE = [
   "./",
   "index.html",
