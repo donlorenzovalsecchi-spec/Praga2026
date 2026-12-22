@@ -314,6 +314,30 @@
   }
 
   /* ---------------- vista Visite ---------------- */
+  const tornaMappa = document.createElement("button");
+  tornaMappa.type = "button";
+  tornaMappa.className = "torna-mappa";
+  tornaMappa.setAttribute("aria-label", "Torna alla mappa");
+  tornaMappa.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>';
+  tornaMappa.tabIndex = -1;
+  document.body.appendChild(tornaMappa);
+  let osservaMappa = null;
+  function mostraTornaMappa(si) {
+    tornaMappa.classList.toggle("visibile", si);
+    tornaMappa.tabIndex = si ? 0 : -1;
+  }
+  tornaMappa.addEventListener("click", () => {
+    const m = $("#vista-visite .mappa");
+    if (m) m.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+  });
+  function seguiMappa(vista) {
+    if (osservaMappa) osservaMappa.disconnect();
+    mostraTornaMappa(false);
+    const m = $(".mappa", vista);
+    if (!m || !("IntersectionObserver" in window)) return;
+    osservaMappa = new IntersectionObserver(([e]) => mostraTornaMappa(!e.isIntersecting && e.boundingClientRect.top < 0));
+    osservaMappa.observe(m);
+  }
   function idTappa(chiave) {
     if (chiave === "★") return "tappa-nepomuceno";
     if (chiave === "+") return "tappa-messa";
@@ -356,6 +380,7 @@
     attivaCampi(box, { g: n, p: `#/visite/${n}` });
     const corpo = $("#visite-corpo", vista);
     corpo.innerHTML = ""; corpo.appendChild(box);
+    seguiMappa(vista);
     if (ancora) requestAnimationFrame(() => evidenzia(ancora));
   }
 
@@ -554,6 +579,7 @@
     $$(".barra a").forEach((a) => { if (a.dataset.tab === nome) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
     const bApp = $(".bottone-appunti");
     if (nome === "appunti") bApp.setAttribute("aria-current", "page"); else bApp.removeAttribute("aria-current");
+    if (nome !== "visite") { if (osservaMappa) osservaMappa.disconnect(); mostraTornaMappa(false); }
     const vista = $(`#vista-${nome}`);
     const chiave = parti.slice(0, 2).join("/");
     const cambioPagina = chiave !== ultimaVista;
