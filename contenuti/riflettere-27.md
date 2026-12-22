@@ -1,8 +1,8 @@
 ## La preghiera della partenza {.partenza}
 
-<p class="orario">Ore 19.00 – Scuole Medie di Luino, prima di salire sul pullman</p>
+<p class="orario">Ore 19.00 – Scuole Medie di Luino, una volta saliti sul pullman</p>
 
-Stasera partiamo. Prima di salire sul pullman ci fermiamo un momento: lasciamo a casa qualcosa, portiamo con noi qualcuno e affidiamo a Dio i giorni che ci aspettano. Partire è sempre un po' attraversare un ponte: si lascia una riva per raggiungerne un'altra.
+Stasera partiamo. Prima di partire ci fermiamo un momento: lasciamo a casa qualcosa, portiamo con noi qualcuno e affidiamo a Dio i giorni che ci aspettano. Partire è sempre un po' attraversare un ponte: si lascia una riva per raggiungerne un'altra.
 
 ### Inizio
 
@@ -41,24 +41,27 @@ Preghiamo insieme e diciamo: **Accompagnaci, Signore.**
 - Per Praga e per le persone che incontreremo: che sappiamo guardare con rispetto la loro storia e la loro fede. Preghiamo.
 - Per la nostra comunità di Luino, per i ragazzi dei nostri oratori e per chi ci ha aiutato a preparare questo viaggio. Preghiamo.
 
-### Padre nostro
-
-Padre nostro che sei nei cieli, sia santificato il tuo nome, venga il tuo regno, sia fatta la tua volontà, come in cielo così in terra. Dacci oggi il nostro pane quotidiano, e rimetti a noi i nostri debiti come anche noi li rimettiamo ai nostri debitori, e non abbandonarci alla tentazione, ma liberaci dal male.
-
 ### Preghiera per il viaggio
 
-Signore Gesù, a Natale hai attraversato la distanza tra il cielo e la terra per venire a stare con noi. Accompagna adesso il nostro viaggio. Tieni svegli i nostri occhi per la bellezza, aperte le orecchie per le storie che ascolteremo, pronto il cuore per chi ci cammina accanto. Fa' che torniamo come i Magi, per un'altra strada: con qualcosa di nuovo da custodire.
-**Amen.**
+*Tutti insieme*
+
+**Signore Gesù, a Natale hai attraversato la distanza tra il cielo e la terra per venire a stare con noi. Accompagna adesso il nostro viaggio. Tieni svegli i nostri occhi per la bellezza, aperte le orecchie per le storie che ascolteremo, pronto il cuore per chi ci cammina accanto. Fa' che torniamo come i Magi, per un'altra strada: con qualcosa di nuovo da custodire.
+Amen.**
 
 ### Alla Madonna
 
-Sotto la tua protezione cerchiamo rifugio, santa Madre di Dio: non disprezzare le suppliche di noi che siamo nella prova, e liberaci da ogni pericolo, o Vergine gloriosa e benedetta.
+*Tutti insieme*
+
+**Sotto la tua protezione cerchiamo rifugio, santa Madre di Dio: non disprezzare le suppliche di noi che siamo nella prova, e liberaci da ogni pericolo, o Vergine gloriosa e benedetta.**
 
 ### Benedizione
 
-Il Signore ti benedica e ti protegga. Il Signore faccia brillare su di te il suo volto e ti doni la sua grazia. Il Signore rivolga a te il suo sguardo e ti conceda la pace. *(Numeri 6,24-26)*
+*Il Signore ti benedica e ti protegga. Il Signore faccia brillare su di te il suo volto e ti doni la sua grazia. Il Signore rivolga a te il suo sguardo e ti conceda la pace. (Numeri 6,24-26)*
 
-E la benedizione di Dio onnipotente, Padre e Figlio e Spirito Santo, discenda su di voi e con voi rimanga sempre.
+Il Signore sia con voi.
+**E con il tuo spirito.**
+
+Vi benedica Dio onnipotente, Padre e Figlio e Spirito Santo.
 **Amen.**
 
 Andiamo in pace.

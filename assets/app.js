@@ -464,7 +464,7 @@
         const tipo = ["mattino", "messa", "sera", "partenza", "stile"].find((k) => nodo.classList.contains(k)) || "sera";
         const sez = document.createElement("section");
         sez.className = `momento ${tipo}`; sez.id = tipo;
-        const sotto = { mattino: "Prima di uscire", messa: "", sera: "Riflessione e Compieta", partenza: "Ore 19.00, Scuole Medie di Luino", stile: "Per tutti i giorni del viaggio" }[tipo];
+        const sotto = { mattino: "Prima di uscire", messa: "", sera: "Riflessione e Compieta", partenza: "Ore 19.00, sul pullman alla partenza", stile: "Per tutti i giorni del viaggio" }[tipo];
         const corpoId = `corpo-${tipo}`;
         const h2 = document.createElement("h2");
         h2.innerHTML = `<button class="momento-apri" type="button" aria-expanded="false" aria-controls="${corpoId}">
