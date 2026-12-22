@@ -15,6 +15,7 @@
     30: { luogo: "Norimberga", titolo: "Castello e centro storico" },
   };
   const RIFLETTERE = {
+    27: { titolo: "Partire", sotto: "la preghiera della partenza e lo stile della vacanza" },
     28: { titolo: "Contare i giorni", sotto: "Lodi, Messa, riflessione della sera e Compieta" },
     29: { titolo: "Ricordare e servire", sotto: "Lodi, Messa al Bambino di Praga, riflessione della sera e Compieta" },
     30: { titolo: "Custodire", sotto: "Lodi, Messa e, sul pullman, riflessione e Compieta" },
@@ -227,7 +228,7 @@
     let pulsanti = "";
     if (st.giorno) {
       pulsanti = `<a class="pulsante" href="#/visite/${st.giorno}">${st.prima ? "Scopri le visite" : "Le visite di oggi"}</a>` +
-        `<a class="pulsante secondario" href="#/riflettere/${st.giorno}">${st.prima ? "La preghiera" : "La preghiera di oggi"}</a>`;
+        `<a class="pulsante secondario" href="#/riflettere/${st.prima ? 27 : st.giorno}">${st.prima ? "La preghiera della partenza" : "La preghiera di oggi"}</a>`;
     } else if (st.appunti) {
       pulsanti = `<a class="pulsante" href="#/appunti">I miei appunti</a>`;
     }
@@ -263,6 +264,8 @@
       while (blocco.nextSibling && !(blocco.nextSibling.tagName === "H2")) c.appendChild(blocco.nextSibling);
       if (VISITE[n]) {
         c.insertAdjacentHTML("beforeend", `<div class="giorno-link"><a href="#/visite/${n}">Le visite del ${n}</a><a href="#/riflettere/${n}">Per riflettere</a></div>`);
+      } else if (n === 27) {
+        c.insertAdjacentHTML("beforeend", `<div class="giorno-link"><a href="#/riflettere/27">La preghiera della partenza</a></div>`);
       }
     }
     corpo.innerHTML = "";
@@ -297,20 +300,24 @@
   }
 
   /* ---------------- selettore dei giorni ---------------- */
+  const GIORNI_SEZIONE = { visite: [28, 29, 30], riflettere: [27, 28, 29, 30] };
   function selettore(sezione, attivo) {
-    const voci = [28, 29, 30].map((n) => {
+    const elenco = GIORNI_SEZIONE[sezione];
+    const voci = elenco.map((n) => {
       const sotto = sezione === "visite" ? VISITE[n].luogo : nomeGiorno(n).nome;
       return `<a href="#/${sezione}/${n}" ${n === attivo ? 'aria-current="true"' : ""}><b>${n}</b><small>${sotto}</small></a>`;
     }).join("");
-    return `<div class="giorni"><nav class="giorni-scelta" aria-label="Scegli il giorno">${voci}</nav></div>`;
+    return `<div class="giorni"><nav class="giorni-scelta" style="--n:${elenco.length}" aria-label="Scegli il giorno">${voci}</nav></div>`;
   }
   function giornoScelto(sezione, richiesto) {
+    const elenco = GIORNI_SEZIONE[sezione];
     const n = Number(richiesto);
-    if ([28, 29, 30].includes(n)) { memoria.set("sulponte.giorno." + sezione, String(n)); return n; }
+    if (elenco.includes(n)) { memoria.set("sulponte.giorno." + sezione, String(n)); return n; }
     const oggi = giornoDelViaggio();
-    if ([28, 29, 30].includes(oggi)) return oggi;
+    if (elenco.includes(oggi)) return oggi;
+    if (oggi === 27) return elenco[0];
     const salvato = Number(memoria.get("sulponte.giorno." + sezione));
-    return [28, 29, 30].includes(salvato) ? salvato : 28;
+    return elenco.includes(salvato) ? salvato : elenco[0];
   }
 
   /* ---------------- vista Visite ---------------- */
@@ -428,6 +435,8 @@
   const SIMBOLI = {
     mattino: '<svg viewBox="0 0 24 24"><circle cx="12" cy="14" r="4"/><path d="M12 5v2M5.6 7.6l1.4 1.4M18.4 7.6 17 9M3 18h18M3 14h1.5M19.5 14H21"/></svg>',
     messa: '<svg viewBox="0 0 24 24"><path d="M12 3v18M7 8h10"/></svg>',
+    partenza: '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="13" rx="2.5"/><path d="M4 11h16M8 20v-3M16 20v-3M7.5 14h1M15.5 14h1"/></svg>',
+    stile: '<svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 19c.6-3.3 2.8-5 5.5-5s4.9 1.7 5.5 5M14 14.3c.8-.4 1.6-.6 2.5-.6 2.3 0 4.2 1.5 4.8 4.8"/></svg>',
     sera: '<svg viewBox="0 0 24 24"><path d="M19 15.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 10.5z"/><path d="M18 3.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z"/></svg>',
   };
   function momentoDiDefault(n) {
@@ -447,15 +456,15 @@
     attivaCampi(box, { g: n, p: `#/riflettere/${n}` });
     nomePinkas(box);
     // ogni titolo di secondo livello diventa un momento che si apre e si chiude
-    const aperto = ancora || momentoDiDefault(n);
+    const aperto = ancora || momentoDiDefault(n) || (n === 27 ? "partenza" : null);
     const momenti = document.createElement("div");
     let corrente = null;
     for (const nodo of Array.from(box.childNodes)) {
       if (nodo.tagName === "H2") {
-        const tipo = ["mattino", "messa", "sera"].find((k) => nodo.classList.contains(k)) || "sera";
+        const tipo = ["mattino", "messa", "sera", "partenza", "stile"].find((k) => nodo.classList.contains(k)) || "sera";
         const sez = document.createElement("section");
         sez.className = `momento ${tipo}`; sez.id = tipo;
-        const sotto = tipo === "mattino" ? "Prima di uscire" : tipo === "messa" ? "" : "Riflessione e Compieta";
+        const sotto = { mattino: "Prima di uscire", messa: "", sera: "Riflessione e Compieta", partenza: "Ore 19.00, Scuole Medie di Luino", stile: "Per tutti i giorni del viaggio" }[tipo];
         const corpoId = `corpo-${tipo}`;
         const h2 = document.createElement("h2");
         h2.innerHTML = `<button class="momento-apri" type="button" aria-expanded="false" aria-controls="${corpoId}">

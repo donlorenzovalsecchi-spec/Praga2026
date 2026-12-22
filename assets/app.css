@@ -157,7 +157,7 @@ h1, h2, h3, h4 { font-family: var(--display); line-height: 1.2; letter-spacing: 
   margin: 0 calc(-1 * max(1rem, env(safe-area-inset-left))); padding: .7rem max(1rem, env(safe-area-inset-left));
   background: var(--sfondo);
 }
-.giorni-scelta { max-width: var(--misura); margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: .4rem;
+.giorni-scelta { max-width: var(--misura); margin: 0 auto; display: grid; grid-template-columns: repeat(var(--n, 3), 1fr); gap: .4rem;
   background: var(--superficie); border: 1px solid var(--linea); border-radius: 16px; padding: .3rem; }
 .giorni-scelta a { text-decoration: none; color: var(--testo-tenue); border-radius: 12px; padding: .45rem .3rem; text-align: center; line-height: 1.15; }
 .giorni-scelta b { display: block; font-family: var(--display); font-weight: 600; font-size: 1.1rem; color: var(--testo); }
@@ -282,6 +282,7 @@ h3.tappa.evidenza .numero { animation: pulsa 1.4s ease-out 2; }
 .momento-apri .simbolo { flex: none; width: 2.6rem; height: 2.6rem; border-radius: 14px; display: grid; place-items: center; background: var(--notte); }
 .momento-apri .simbolo svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: var(--oro); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .momento.mattino .simbolo { background: #f3d68f; } .momento.mattino .simbolo svg { stroke: #8a5a00; }
+.momento.stile .simbolo { background: var(--oro); } .momento.stile .simbolo svg { stroke: var(--notte); }
 .momento-apri small { display: block; font-size: .7rem; font-weight: 500; color: var(--testo-tenue); margin-top: .2rem; }
 .momento-apri .freccia { margin-left: auto; width: 1.2rem; height: 1.2rem; transition: transform .25s ease; fill: none; stroke: var(--testo-tenue); stroke-width: 2; }
 .momento.aperto .freccia { transform: rotate(180deg); }

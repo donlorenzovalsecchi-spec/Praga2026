@@ -14,6 +14,7 @@ Tutti i testi sono nella cartella `contenuti/`, in Markdown, e si possono modifi
 | --- | --- |
 | `programma.md` | Benvenuto, giorni dal 27 al 31, Messe, informazioni pratiche |
 | `visite-28.md`, `visite-29.md`, `visite-30.md` | Le visite guidate di ogni giornata |
+| `riflettere-27.md` | Preghiera della partenza e stile della vacanza |
 | `riflettere-28.md`, `riflettere-29.md`, `riflettere-30.md` | Lodi, Messa e sera di ogni giornata |
 | `lodi-28.md`, `lodi-29.md`, `lodi-30.md` | Le Lodi di ogni giornata |
 | `compieta.md` | La Compieta, uguale per le tre sere |
@@ -23,7 +24,7 @@ Alcune convenzioni:
 
 - `### [12] Titolo` crea una tappa numerata, collegata al numero 12 della mappa del giorno. `[★]` è la statua di Nepomuceno, `[+]` la Messa al Bambino di Praga, `[P]` la discesa dal pullman a Norimberga.
 - `## Titolo {.rosso}` apre un gruppo di tappe con il colore del percorso sulla mappa (`rosso`, `blu`, `verde`, `viola`, `grigio`).
-- Nelle pagine «Per riflettere» ogni titolo `##` diventa un momento della giornata (`{.mattino}`, `{.messa}`, `{.sera}`).
+- Nelle pagine «Per riflettere» ogni titolo `##` diventa un momento della giornata (`{.mattino}`, `{.messa}`, `{.sera}`, e il 27 `{.partenza}` e `{.stile}`).
 - `<div class="campo" data-id="nome-univoco" data-label="Domanda"></div>` crea uno spazio per scrivere; un elenco dentro `<div class="domande" data-id="…">` aggiunge uno spazio sotto ogni domanda.
 
 Dopo una modifica, i telefoni vedono i testi nuovi alla seconda apertura dell'app (la prima volta usano la copia salvata). Se si cambiano file diversi dai contenuti, conviene aumentare `VERSIONE` in `sw.js`.

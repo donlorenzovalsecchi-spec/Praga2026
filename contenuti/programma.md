@@ -6,7 +6,7 @@ Praga vive di ponti. Uniscono il Castello e la Città Vecchia, il quartiere cris
 
 ## Domenica 27 dicembre {#g27}
 
-**Sera.** Ritrovo e partenza alle 19.00 dalle Scuole Medie di Luino. Viaggio notturno verso Praga.
+**Sera.** Ritrovo alle 19.00 alle Scuole Medie di Luino, preghiera della partenza e partenza. Viaggio notturno verso Praga.
 
 ## Lunedì 28 dicembre {#g28}
 
@@ -44,6 +44,7 @@ Praga vive di ponti. Uniscono il Castello e la Città Vecchia, il quartiere cris
 
 Dal 28 al 30 celebriamo ogni giorno la Messa: il 29 alle 13.15 nella chiesa di Santa Maria della Vittoria, al Bambino di Praga; il 28 e il 30 in una chiesa lungo il percorso, con orario e luogo che verranno comunicati durante il viaggio. Al mattino preghiamo le Lodi; la sera, prima di Compieta, raccogliamo la giornata con una riflessione, ogni sera su una parola. Durante le diverse giornate ci sarà anche la possibilità di confessarsi o fare due chiacchiere con il don.
 
+- **Partire**, domenica sera prima di salire sul pullman: la preghiera del viaggio e lo stile della vacanza.
 - **Contare i giorni**, lunedì sera: la Città Vecchia e l'Orologio, il tempo che ci è dato.
 - **Ricordare e servire**, martedì sera: il Quartiere ebraico e il Castello, la memoria dei nomi e la fede ricevuta, con sant'Agnese, santa Ludmilla e san Venceslao.
 - **Custodire**, mercoledì sera sul pullman: il Ponte Carlo e san Giovanni Nepomuceno.
