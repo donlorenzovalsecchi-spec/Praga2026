@@ -1,6 +1,6 @@
 <div class="nota piccola">
 
-Chi guida legge le righe in tondo, tutti rispondono con quelle in grassetto. L'asterisco segna la pausa a metà del versetto.
+Le Lodi saranno pregate a cori alterni. Le righe in grassetto sono la risposta di tutti; l'asterisco segna la pausa a metà del versetto.
 
 </div>
 
