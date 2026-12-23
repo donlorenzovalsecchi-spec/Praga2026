@@ -70,3 +70,13 @@ Andiamo in pace.
 ## Lo stile della vacanza {.stile}
 
 Ciascuno è qui per motivi diversi e la sfida sarà quella di vivere un'esperienza come gruppo e per intero. Sarebbe davvero un peccato se qualcuno volesse ritagliarsi la sua «vacanza dentro la vacanza». Visite, tempi e indicazioni sono gli stessi per tutti. Non ci mancherà il tempo per stare insieme, per divertirci, per riposare, per riflettere, per pregare… Cerchiamo di vivere ogni istante a partire dalla ricchezza di essere qui come Oratori di Luino.
+
+Alcune indicazioni per vivere bene questa esperienza:
+
+- Rispetto delle indicazioni date e dello stile dell'esperienza.
+- Puntualità per i ritrovi, le partenze, i rientri.
+- Fumo e alcol: non siamo nel proibizionismo, ma questi non siano il fine dei nostri giorni insieme o il bisogno di ogni momento.
+- Ostello e camere: ognuno ha la sua camera e quella è… Non vaghiamo fra le camere e non cerchiamo scappatelle notturne. C'è tutto il tempo per stare insieme durante il giorno e la notte è fatta per riposare.
+- Disponibilità ad adattarsi: meteo, mezzi, imprevisti… La pazienza è una forma di rispetto per chi ha investito tempo nel preparare la vacanza e di aiuto reciproco per affrontare anche le difficoltà.
+- Desiderio di mettersi in gioco: fidatevi dell'esperienza e del gruppo… Possono accadere cose davvero belle.
+- Per i minorenni: siamo all'estero e siete sotto la diretta responsabilità del Don, qualunque cosa accada. **In parte questo vale anche per i maggiorenni… Per cui sempre la testa sulle spalle.**
