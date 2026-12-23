@@ -126,4 +126,4 @@ La storia di Giovanni Nepomuceno la ascoltiamo nella riflessione di domani sera,
 
 Il battello percorre la Moldava per circa 50 minuti: dal fiume si vedono il Castello illuminato, il Ponte Carlo e le rive di Malá Strana e della Città Vecchia. Il punto di imbarco verrà comunicato sul posto.
 
-Si cena da U Fleků, nella Città Nuova: è una birreria storica, attiva dal Quattrocento, che produce ancora la sua birra scura. Le sale hanno nomi propri e pareti decorate; spesso un fisarmonicista passa tra i tavoli.
+Si cena da U Fleků, nella Città Nuova: è una birreria storica, attiva dal Quattrocento, che produce ancora la sua birra scura. Le sale hanno nomi propri e pareti decorate; spesso un fisarmonicista passa tra i tavoli. Il menù tradotto in italiano, con i prezzi in euro, è nella sezione [In viaggio](#/viaggio/menu).

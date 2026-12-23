@@ -406,6 +406,20 @@ details.sfida.completa { border-color: var(--notte); }
 .cambio-tasso input { width: 5.5rem; padding: .4rem .6rem; font-family: var(--display); font-weight: 600; }
 .testo-link { background: none; border: 0; color: var(--link); text-decoration: underline; cursor: pointer; font-family: var(--display); font-size: .74rem; padding: .3rem; }
 .cambio-nota { color: var(--testo-tenue); font-size: .88rem; margin: .6rem 0 0; }
+.menu-scelta { display: grid; grid-template-columns: 1fr 1fr; gap: .3rem; padding: .3rem; border-radius: 14px; background: var(--superficie); border: 1px solid var(--linea); margin: 0 0 .6rem; }
+.menu-scelta button { border: 0; border-radius: 10px; padding: .55rem; cursor: pointer; background: none; color: var(--testo-tenue); font-family: var(--display); font-weight: 600; font-size: .85rem; }
+.menu-scelta button[aria-pressed="true"] { background: var(--notte); color: var(--oro); }
+:root[data-tema="scuro"] .menu-scelta button[aria-pressed="true"] { background: var(--oro); color: var(--notte); }
+.menu-sez h3 { font-size: .95rem; margin: 1.3rem 0 .3rem; color: var(--oro-scuro); }
+.menu-sez ul { list-style: none; margin: 0; padding: 0; }
+.menu-sez li { display: grid; grid-template-columns: 3.6rem 1fr auto; gap: .6rem; align-items: start; padding: .65rem 0; border-bottom: 1px solid var(--linea); }
+.menu-q { font-family: var(--display); font-size: .68rem; color: var(--testo-tenue); padding-top: .2rem; }
+.menu-nome b { display: block; font-weight: 600; line-height: 1.35; }
+.menu-nome small { display: block; font-size: .82rem; color: var(--testo-tenue); font-style: italic; line-height: 1.35; margin-top: .15rem; }
+.menu-nome .menu-nota { font-style: normal; }
+.menu-prezzo { text-align: right; white-space: nowrap; }
+.menu-prezzo b { display: block; font-family: var(--display); font-size: .88rem; font-weight: 600; }
+.menu-prezzo .eur { display: block; font-size: .82rem; color: var(--testo-tenue); }
 
 .cartello { position: fixed; inset: 0; z-index: 80; background: #fff; color: #111; display: grid; place-items: center; padding: 1.5rem; overflow: auto; }
 .cartello-int { max-width: 36rem; text-align: center; }

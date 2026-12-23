@@ -1,0 +1,465 @@
+{
+  "nome": "U Fleků",
+  "fonte": "Menù alla carta 2026 della birreria U Fleků, Křemencova 11, Praha 1",
+  "note": "Aperto tutti i giorni dalle 10.00 alle 23.00, con musica dal vivo ogni sera. Il menù con gli allergeni si chiede al cameriere. I prezzi sono quelli del menù 2026; gli euro sono calcolati con il cambio del convertitore e sono indicativi.",
+  "sezioni": [
+    {
+      "gruppo": "Bevande",
+      "titolo": "Birra",
+      "voci": [
+        {
+          "q": "0,4 l",
+          "it": "Birra scura della casa, 13°",
+          "cs": "Flekovské tmavé pivo 13°",
+          "kc": 99,
+          "nota": "Prodotta con quattro tipi di malto d'orzo, acqua, luppolo e lievito."
+        },
+        {
+          "q": "0,4 l",
+          "it": "Birra chiara della casa, 13°",
+          "cs": "Flekovské světlé pivo 13°",
+          "kc": 99,
+          "nota": "Prodotta con due tipi di malto d'orzo, acqua, luppolo e lievito."
+        },
+        {
+          "q": "0,5 l",
+          "it": "Birra analcolica Birell, in bottiglia",
+          "cs": "Nealko pivo Birell láhev",
+          "kc": 79
+        }
+      ]
+    },
+    {
+      "gruppo": "Bevande",
+      "titolo": "Bibite",
+      "voci": [
+        {
+          "q": "0,33 l",
+          "it": "Coca-Cola, Coca-Cola Zero, Fanta, Sprite",
+          "cs": "Coca-Cola, Coca-Cola Zero, Fanta, Sprite",
+          "kc": 79
+        },
+        {
+          "q": "0,25 l",
+          "it": "Acqua tonica Kinley",
+          "cs": "Kinley Tonic Water",
+          "kc": 79
+        },
+        {
+          "q": "0,25 l",
+          "it": "Succo Cappy: arancia, mela o altri gusti",
+          "cs": "Cappy pomeranč, jablko a dle nabídky",
+          "kc": 79
+        },
+        {
+          "q": "0,25 l",
+          "it": "Tè freddo Fuzetea, gusti del giorno",
+          "cs": "Fuzetea ledový čaj",
+          "kc": 79
+        },
+        {
+          "q": "0,3 l",
+          "it": "Acqua Natura naturale, leggermente frizzante o frizzante",
+          "cs": "Natura neperlivá / jemně perlivá / perlivá",
+          "kc": 79
+        },
+        {
+          "q": "0,33 l",
+          "it": "Römerquelle alla citronella",
+          "cs": "Römerquelle Citronová tráva",
+          "kc": 79
+        }
+      ]
+    },
+    {
+      "gruppo": "Bevande",
+      "titolo": "Bevande calde",
+      "voci": [
+        {
+          "q": "35 ml",
+          "it": "Caffè: espresso, cappuccino, latte macchiato",
+          "cs": "káva – espresso, cappuccino, latte",
+          "kc": 59
+        },
+        {
+          "q": "1 pz",
+          "it": "Tè",
+          "cs": "čaj",
+          "kc": 59
+        }
+      ]
+    },
+    {
+      "gruppo": "Bevande",
+      "titolo": "Vini e spumanti",
+      "voci": [
+        {
+          "q": "0,2 l",
+          "it": "Vino bianco o rosso, al calice",
+          "cs": "Bílá a červená vína",
+          "kc": 99
+        },
+        {
+          "q": "0,75 l",
+          "it": "Bottiglia di vino, a scelta",
+          "cs": "Víno dle výběru",
+          "kc": 299
+        },
+        {
+          "q": "0,75 l",
+          "it": "Spumante Bohemia Sekt",
+          "cs": "Bohemia sekt",
+          "kc": 299
+        },
+        {
+          "q": "0,75 l",
+          "it": "Prosecco",
+          "cs": "Prosecco",
+          "kc": 399
+        }
+      ]
+    },
+    {
+      "gruppo": "Bevande",
+      "titolo": "Liquori e distillati",
+      "voci": [
+        {
+          "q": "4 cl",
+          "it": "Becherovka, liquore alle erbe di Karlovy Vary",
+          "cs": "Becherovka",
+          "kc": 79
+        },
+        {
+          "q": "4 cl",
+          "it": "Idromele",
+          "cs": "Medovina",
+          "kc": 79
+        },
+        {
+          "q": "4 cl",
+          "it": "Fernet",
+          "cs": "Fernet",
+          "kc": 79
+        },
+        {
+          "q": "4 cl",
+          "it": "Rum",
+          "cs": "Rum",
+          "kc": 79
+        },
+        {
+          "q": "4 cl",
+          "it": "Acquavite di prugne",
+          "cs": "Slivovice",
+          "kc": 79
+        },
+        {
+          "q": "4 cl",
+          "it": "Vodka",
+          "cs": "Vodka",
+          "kc": 79
+        },
+        {
+          "q": "4 cl",
+          "it": "Whisky scozzese",
+          "cs": "Skotská whisky",
+          "kc": 89
+        },
+        {
+          "q": "4 cl",
+          "it": "Gin Beefeater",
+          "cs": "Gin Beefeater",
+          "kc": 89
+        }
+      ]
+    },
+    {
+      "gruppo": "Cibo",
+      "titolo": "Antipasti freddi",
+      "voci": [
+        {
+          "q": "150 g",
+          "it": "Coppa di testa con aceto e cipolla, pane",
+          "cs": "Tlačenka s octem a cibulí, chléb",
+          "kc": 169
+        },
+        {
+          "q": "100 g",
+          "it": "Formaggio alla birra con burro e cipolla, pane tostato",
+          "cs": "Pivní sýr, máslo, cibulka, topinky",
+          "kc": 169
+        },
+        {
+          "q": "100 g",
+          "it": "Crema spalmabile di ciccioli, pane",
+          "cs": "Škvarková pomazánka, chléb",
+          "kc": 169
+        },
+        {
+          "q": "1 pz",
+          "it": "Hermelín marinato (formaggio a crosta bianca, simile al camembert), pane",
+          "cs": "Nakládaný hermelín, chléb",
+          "kc": 169
+        },
+        {
+          "q": "100 g",
+          "it": "Prosciutto cotto di Praga con burro e cetriolino, pane",
+          "cs": "Pražská šunka s máslem a okurkou, chléb",
+          "kc": 219
+        },
+        {
+          "q": "100 g",
+          "it": "Coppa di maiale affumicata con senape, rafano e cetriolino, pane",
+          "cs": "Uzená krkovička s hořčicí, křenem a okurkou, chléb",
+          "kc": 219
+        },
+        {
+          "q": "100 g",
+          "it": "Tagliere di formaggi, pane",
+          "cs": "Sýrová mísa, chléb",
+          "kc": 219
+        }
+      ]
+    },
+    {
+      "gruppo": "Cibo",
+      "titolo": "Zuppe e antipasti caldi",
+      "voci": [
+        {
+          "q": "0,25 l",
+          "it": "Zuppa di patate della casa",
+          "cs": "Flekovská bramboračka",
+          "kc": 89
+        },
+        {
+          "q": "0,25 l",
+          "it": "Zuppa del giorno",
+          "cs": "Polévka dle denní nabídky",
+          "kc": 89
+        },
+        {
+          "q": "100 g",
+          "it": "Coppa di maiale affumicata calda con rafano e senape, pane",
+          "cs": "Uzená krkovička s křenem a hořčicí, chléb",
+          "kc": 219
+        }
+      ]
+    },
+    {
+      "gruppo": "Cibo",
+      "titolo": "Insalate",
+      "voci": [
+        {
+          "q": "200 g",
+          "it": "Insalata di cavolo",
+          "cs": "Zelný salát",
+          "kc": 119
+        },
+        {
+          "q": "200 g",
+          "it": "Insalata šopska: pomodori, peperoni, cetrioli, formaggio balcanico",
+          "cs": "Šopský salát",
+          "kc": 159
+        },
+        {
+          "q": "300 g",
+          "it": "Insalata greca: pomodori, peperoni, cetrioli, olive, cipolla, formaggio balcanico, origano, aceto di vino, olio d'oliva",
+          "cs": "Řecký salát",
+          "kc": 209
+        }
+      ]
+    },
+    {
+      "gruppo": "Cibo",
+      "titolo": "Piatti principali",
+      "voci": [
+        {
+          "q": "150 g",
+          "it": "Gulasch della casa con canederli di pane e canederli allo speck",
+          "cs": "Flekovský guláš, špekové knedlíky, houskové knedlíky",
+          "kc": 309
+        },
+        {
+          "q": "150 g",
+          "it": "Svíčková: manzo in salsa alla panna, canederli di pane",
+          "cs": "Svíčková na smetaně, houskové knedlíky",
+          "kc": 309
+        },
+        {
+          "q": "150 g",
+          "it": "«Passero moravo» (bocconcini di maiale arrosto), crauti, canederli di pane e di patate",
+          "cs": "Moravský vrabec, kysané zelí, houskové a bramborové knedlíky",
+          "kc": 309
+        },
+        {
+          "q": "150 g",
+          "it": "Coppa di maiale affumicata, cavolo rosso, canederli di pane e allo speck",
+          "cs": "Uzená krkovička, červené zelí, houskové a špekové knedlíky",
+          "kc": 309
+        },
+        {
+          "q": "1 pz",
+          "it": "Coscia d'anatra confit, cavolo rosso, canederli di patate",
+          "cs": "Konfitované kachní stehno, červené zelí, bramborové knedlíky",
+          "kc": 379
+        },
+        {
+          "q": "½",
+          "it": "Mezzo pollo arrosto, verdure grigliate con champignon, purè di patate",
+          "cs": "Pečené kuře, grilovaná zelenina se žampiony, šťouchané brambory",
+          "kc": 329
+        }
+      ]
+    },
+    {
+      "gruppo": "Cibo",
+      "titolo": "Specialità",
+      "voci": [
+        {
+          "q": "180 g",
+          "it": "Cotoletta di maiale impanata, purè di patate, limone",
+          "cs": "Vepřový řízek, šťouchané brambory, citron",
+          "kc": 309
+        },
+        {
+          "q": "600 g",
+          "it": "Stinco di maiale arrosto con verdure, pane",
+          "cs": "Pečené koleno se zeleninovou oblohou, chléb",
+          "kc": 389
+        },
+        {
+          "q": "600 g",
+          "it": "Costine di maiale arrosto con verdure e salsa barbecue, pane",
+          "cs": "Pečená vepřová žebra, zeleninová obloha, BBQ omáčka, chléb",
+          "kc": 389
+        },
+        {
+          "q": "200 g",
+          "it": "Salsiccia arrostita con senape, rafano e ketchup, pane",
+          "cs": "Opékaná klobása, hořčice, křen, kečup, chléb",
+          "kc": 249
+        }
+      ]
+    },
+    {
+      "gruppo": "Cibo",
+      "titolo": "Per vegetariani",
+      "voci": [
+        {
+          "q": "300 g",
+          "it": "Piatto vegetariano: halloumi, verdure grigliate con champignon, purè di patate",
+          "cs": "Vegetariánský talíř",
+          "kc": 309
+        },
+        {
+          "q": "150 g",
+          "it": "Formaggio fritto impanato con patatine e salsa tartara",
+          "cs": "Smažený sýr, hranolky, tatarka",
+          "kc": 309
+        }
+      ]
+    },
+    {
+      "gruppo": "Cibo",
+      "titolo": "Dolci",
+      "voci": [
+        {
+          "q": "1 pz",
+          "it": "Strudel di mele con panna montata",
+          "cs": "Jablkový závin se šlehačkou",
+          "kc": 89
+        },
+        {
+          "q": "1 pz",
+          "it": "Torta soffice di quark con uvetta e panna montata",
+          "cs": "Jemný tvarohový řez s rozinkami a šlehačkou",
+          "kc": 89
+        },
+        {
+          "q": "1 pz",
+          "it": "Coppa gelato con frutta, panna e glassa al cioccolato",
+          "cs": "Zmrzlinový pohár",
+          "kc": 109
+        }
+      ]
+    },
+    {
+      "gruppo": "Cibo",
+      "titolo": "Contorni e salse",
+      "voci": [
+        {
+          "q": "140 g",
+          "it": "Canederli di pane",
+          "cs": "Houskové knedlíky",
+          "kc": 69
+        },
+        {
+          "q": "200 g",
+          "it": "Canederli di patate",
+          "cs": "Bramborové knedlíky",
+          "kc": 69
+        },
+        {
+          "q": "200 g",
+          "it": "Canederli allo speck",
+          "cs": "Špekové knedlíky",
+          "kc": 69
+        },
+        {
+          "q": "200 g",
+          "it": "Purè di patate",
+          "cs": "Šťouchané brambory",
+          "kc": 69
+        },
+        {
+          "q": "200 g",
+          "it": "Patatine fritte",
+          "cs": "Hranolky",
+          "kc": 109
+        },
+        {
+          "q": "150 g",
+          "it": "Cavolo rosso",
+          "cs": "Červené zelí",
+          "kc": 69
+        },
+        {
+          "q": "150 g",
+          "it": "Crauti",
+          "cs": "Kysané zelí",
+          "kc": 69
+        },
+        {
+          "q": "1 porzione",
+          "it": "Salsa demi-glace",
+          "cs": "Demi-glace omáčka",
+          "kc": 49
+        },
+        {
+          "q": "1 porzione",
+          "it": "Ketchup",
+          "cs": "Kečup",
+          "kc": 49
+        },
+        {
+          "q": "1 porzione",
+          "it": "Salsa tartara",
+          "cs": "Tatarská omáčka",
+          "kc": 49
+        },
+        {
+          "q": "2 fette",
+          "it": "Pane",
+          "cs": "Chléb",
+          "kc": 10
+        },
+        {
+          "q": "3 fette",
+          "it": "Pane tostato",
+          "cs": "Topinky",
+          "kc": 59
+        }
+      ]
+    }
+  ]
+}

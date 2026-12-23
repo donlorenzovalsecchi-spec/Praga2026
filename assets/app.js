@@ -759,6 +759,17 @@
 
   async function vistaViaggio(vista) {
     const dati = JSON.parse(await scarica("contenuti/viaggio.json"));
+    const menu = JSON.parse(await scarica("contenuti/menu-ufleku.json"));
+    const gruppiMenu = [...new Set(menu.sezioni.map((s) => s.gruppo))].sort((x, y) => (x === "Cibo" ? -1 : y === "Cibo" ? 1 : 0));
+    const menuHtml = menu.sezioni.map((s) => `
+      <div class="menu-sez" data-gruppo="${esc(s.gruppo)}">
+        <h3>${esc(s.titolo)}</h3>
+        <ul>${s.voci.map((v) => `
+          <li><span class="menu-q">${esc(v.q)}</span>
+            <div class="menu-nome"><b>${esc(v.it)}</b><small lang="cs">${esc(v.cs)}</small>${v.nota ? `<small class="menu-nota">${esc(v.nota)}</small>` : ""}</div>
+            <div class="menu-prezzo"><b>${v.kc} Kč</b><span class="eur" data-kc="${v.kc}"></span></div></li>`).join("")}
+        </ul>
+      </div>`).join("");
     const a = dati.alloggio, don = dati.don;
     const tel = (t) => "tel:" + t.replace(/[^+\d]/g, "");
     const frasi = dati.frasi.map((gr, gi) => `
@@ -793,6 +804,14 @@
         <h2>Frasi utili</h2>
         <p class="strumento-intro">Tocca l'altoparlante per sentire la frase: gli audio funzionano anche senza rete.</p>
         ${frasi}
+      </section>
+
+      <section class="strumento" id="menu">
+        <h2>Il menù di ${esc(menu.nome)}</h2>
+        <p class="strumento-intro">La birreria della cena di martedì 29, con i piatti tradotti e i prezzi in corone e in euro. Il nome in ceco aiuta a ordinare.</p>
+        <div class="menu-scelta">${gruppiMenu.map((g, i) => `<button type="button" data-gruppo="${esc(g)}" aria-pressed="${i === 0}">${esc(g)}</button>`).join("")}</div>
+        <div class="menu-lista">${menuHtml}</div>
+        <p class="cambio-nota">${esc(menu.note)}</p>
       </section>
 
       <section class="strumento" id="convertitore">
@@ -836,11 +855,22 @@
     tasso.value = formato(numero(memoria.get(CHIAVE_CAMBIO, "")) || tassoBase, 3);
     const daCorone = () => { const v = numero(czk.value); eur.value = isFinite(v) ? formato(v / leggiTasso()) : ""; };
     const daEuro = () => { const v = numero(eur.value); czk.value = isFinite(v) ? formato(v * leggiTasso(), 0) : ""; };
+    const euroMenu = () => {
+      const t = leggiTasso();
+      $$(".eur[data-kc]", vista).forEach((el) => { el.textContent = "≈ " + (+el.dataset.kc / t).toLocaleString("it-IT", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €"; });
+    };
+    const mostraGruppo = (g) => {
+      $$(".menu-scelta button", vista).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.gruppo === g)));
+      $$(".menu-sez", vista).forEach((s) => { s.hidden = s.dataset.gruppo !== g; });
+    };
+    $$(".menu-scelta button", vista).forEach((b) => b.addEventListener("click", () => mostraGruppo(b.dataset.gruppo)));
+    mostraGruppo(gruppiMenu[0]);
+    euroMenu();
     czk.addEventListener("input", daCorone);
     eur.addEventListener("input", daEuro);
-    tasso.addEventListener("input", () => { if (numero(tasso.value) > 0) memoria.set(CHIAVE_CAMBIO, String(numero(tasso.value))); daCorone(); });
+    tasso.addEventListener("input", () => { if (numero(tasso.value) > 0) memoria.set(CHIAVE_CAMBIO, String(numero(tasso.value))); daCorone(); euroMenu(); });
     $$(".cambio-rapidi button", vista).forEach((b) => b.addEventListener("click", () => { czk.value = b.dataset.czk; daCorone(); }));
-    $('[data-azione="tasso-originale"]', vista).addEventListener("click", () => { memoria.del(CHIAVE_CAMBIO); tasso.value = formato(tassoBase, 3); daCorone(); });
+    $('[data-azione="tasso-originale"]', vista).addEventListener("click", () => { memoria.del(CHIAVE_CAMBIO); tasso.value = formato(tassoBase, 3); daCorone(); euroMenu(); });
   }
   function mostraCartello(html) {
     $("#cartello-int").innerHTML = html + '<button type="button" class="pulsante" id="cartello-chiudi">Chiudi</button>';

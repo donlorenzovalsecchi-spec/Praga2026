@@ -1,5 +1,5 @@
 /* Sul ponte – service worker: tiene l'app disponibile anche senza rete */
-const VERSIONE = "sulponte-v16";
+const VERSIONE = "sulponte-v17";
 const FILE = [
   "./",
   "index.html",
@@ -18,6 +18,7 @@ const FILE = [
   "contenuti/lodi-28.md",
   "contenuti/lodi-29.md",
   "contenuti/lodi-30.md",
+  "contenuti/menu-ufleku.json",
   "contenuti/programma.md",
   "contenuti/riflettere-27.md",
   "contenuti/riflettere-28.md",

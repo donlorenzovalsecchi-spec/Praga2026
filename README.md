@@ -19,6 +19,7 @@ Tutti i testi sono nella cartella `contenuti/`, in Markdown, e si possono modifi
 | `lodi-28.md`, `lodi-29.md`, `lodi-30.md` | Le Lodi di ogni giornata |
 | `compieta.md` | La Compieta, uguale per le tre sere |
 | `fonti.md` | Fonti e note sui testi |
+| `menu-ufleku.json` | Il menù della birreria U Fleků tradotto, con i prezzi in corone (gli euro li calcola l'app) |
 | `viaggio.json` | Sezione «In viaggio»: indirizzo dell'ostello, telefono del don, cambio corona–euro, frasi utili in ceco e tedesco |
 | `../audio/` | Gli audio delle frasi utili (voci sintetiche Piper, CC0): se si cambia il testo di una frase, va rigenerato il suo file, altrimenti si può togliere il campo `audio` e l'app userà la voce del telefono |
 
